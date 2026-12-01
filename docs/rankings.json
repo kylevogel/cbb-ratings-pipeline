@@ -1,5 +1,5 @@
 {
-  "updated": "Updated: 11/30/2026 at 06:52 pm EST",
+  "updated": "Updated: 12/01/2026 at 08:22 am EST",
   "teams": [
     {
       "team": "Houston",
@@ -48,7 +48,7 @@
       "avg_rank": 5,
       "net_rank": null,
       "kenpom_rank": 6,
-      "bpi_rank": 5,
+      "bpi_rank": 6,
       "sos_rank": 9
     },
     {
@@ -77,7 +77,7 @@
       "ap_rank": 5,
       "avg_rank": 8,
       "net_rank": null,
-      "kenpom_rank": 11,
+      "kenpom_rank": 12,
       "bpi_rank": 8,
       "sos_rank": 41
     },
@@ -112,10 +112,20 @@
       "sos_rank": 61
     },
     {
+      "team": "Connecticut",
+      "record": "5-2",
+      "ap_rank": 16,
+      "avg_rank": 12,
+      "net_rank": null,
+      "kenpom_rank": 11,
+      "bpi_rank": 5,
+      "sos_rank": 39
+    },
+    {
       "team": "Texas Tech",
       "record": "7-1",
       "ap_rank": 9,
-      "avg_rank": 12,
+      "avg_rank": 13,
       "net_rank": null,
       "kenpom_rank": 17,
       "bpi_rank": 11,
@@ -125,21 +135,11 @@
       "team": "Michigan State",
       "record": "6-1",
       "ap_rank": 8,
-      "avg_rank": 13,
+      "avg_rank": 14,
       "net_rank": null,
       "kenpom_rank": 14,
       "bpi_rank": 15,
       "sos_rank": 13
-    },
-    {
-      "team": "Connecticut",
-      "record": "4-2",
-      "ap_rank": 16,
-      "avg_rank": 14,
-      "net_rank": null,
-      "kenpom_rank": 12,
-      "bpi_rank": 6,
-      "sos_rank": 39
     },
     {
       "team": "Tennessee",
@@ -212,24 +212,24 @@
       "sos_rank": 2
     },
     {
-      "team": "Utah State",
+      "team": "Missouri",
       "record": "7-1",
       "ap_rank": null,
       "avg_rank": 22,
       "net_rank": null,
-      "kenpom_rank": 20,
-      "bpi_rank": 34,
-      "sos_rank": 32
+      "kenpom_rank": 29,
+      "bpi_rank": 26,
+      "sos_rank": 26
     },
     {
-      "team": "Missouri",
+      "team": "Utah State",
       "record": "7-1",
       "ap_rank": null,
       "avg_rank": 23,
       "net_rank": null,
-      "kenpom_rank": 29,
-      "bpi_rank": 26,
-      "sos_rank": 26
+      "kenpom_rank": 20,
+      "bpi_rank": 35,
+      "sos_rank": 32
     },
     {
       "team": "USC",
@@ -267,8 +267,8 @@
       "ap_rank": 21,
       "avg_rank": 27,
       "net_rank": null,
-      "kenpom_rank": 35,
-      "bpi_rank": 24,
+      "kenpom_rank": 33,
+      "bpi_rank": 25,
       "sos_rank": 35
     },
     {
@@ -277,7 +277,7 @@
       "ap_rank": 17,
       "avg_rank": 28,
       "net_rank": null,
-      "kenpom_rank": 33,
+      "kenpom_rank": 34,
       "bpi_rank": 54,
       "sos_rank": 25
     },
@@ -307,7 +307,7 @@
       "ap_rank": 25,
       "avg_rank": 31,
       "net_rank": null,
-      "kenpom_rank": 34,
+      "kenpom_rank": 35,
       "bpi_rank": 46,
       "sos_rank": 92
     },
@@ -348,7 +348,7 @@
       "avg_rank": 35,
       "net_rank": null,
       "kenpom_rank": 36,
-      "bpi_rank": 35,
+      "bpi_rank": 34,
       "sos_rank": 24
     },
     {
@@ -452,24 +452,24 @@
       "sos_rank": 11
     },
     {
-      "team": "Notre Dame",
-      "record": "8-1",
-      "ap_rank": null,
-      "avg_rank": 46,
-      "net_rank": null,
-      "kenpom_rank": 50,
-      "bpi_rank": 64,
-      "sos_rank": 96
-    },
-    {
       "team": "North Carolina",
       "record": "5-2",
       "ap_rank": null,
-      "avg_rank": 47,
+      "avg_rank": 46,
       "net_rank": null,
       "kenpom_rank": 56,
       "bpi_rank": 44,
       "sos_rank": 10
+    },
+    {
+      "team": "Notre Dame",
+      "record": "8-1",
+      "ap_rank": null,
+      "avg_rank": 47,
+      "net_rank": null,
+      "kenpom_rank": 50,
+      "bpi_rank": 65,
+      "sos_rank": 96
     },
     {
       "team": "DePaul",
@@ -482,20 +482,30 @@
       "sos_rank": 93
     },
     {
-      "team": "Virginia Tech",
-      "record": "7-1",
+      "team": "Wichita State",
+      "record": "8-1",
       "ap_rank": null,
       "avg_rank": 49,
       "net_rank": null,
-      "kenpom_rank": 51,
-      "bpi_rank": 58,
+      "kenpom_rank": 54,
+      "bpi_rank": 64,
+      "sos_rank": 99
+    },
+    {
+      "team": "Virginia Tech",
+      "record": "7-1",
+      "ap_rank": null,
+      "avg_rank": 50,
+      "net_rank": null,
+      "kenpom_rank": 52,
+      "bpi_rank": 57,
       "sos_rank": 107
     },
     {
       "team": "Ohio State",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 50,
+      "avg_rank": 51,
       "net_rank": null,
       "kenpom_rank": 43,
       "bpi_rank": 42,
@@ -505,9 +515,9 @@
       "team": "Xavier",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 51,
+      "avg_rank": 52,
       "net_rank": null,
-      "kenpom_rank": 52,
+      "kenpom_rank": 53,
       "bpi_rank": 48,
       "sos_rank": 52
     },
@@ -515,31 +525,21 @@
       "team": "Memphis",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 52,
+      "avg_rank": 53,
       "net_rank": null,
       "kenpom_rank": 57,
-      "bpi_rank": 65,
+      "bpi_rank": 66,
       "sos_rank": 14
     },
     {
       "team": "Oregon State",
       "record": "9-0",
       "ap_rank": null,
-      "avg_rank": 53,
+      "avg_rank": 54,
       "net_rank": null,
       "kenpom_rank": 82,
       "bpi_rank": 85,
       "sos_rank": 105
-    },
-    {
-      "team": "Wichita State",
-      "record": "7-1",
-      "ap_rank": null,
-      "avg_rank": 54,
-      "net_rank": null,
-      "kenpom_rank": 55,
-      "bpi_rank": 69,
-      "sos_rank": 99
     },
     {
       "team": "Kentucky",
@@ -568,7 +568,7 @@
       "avg_rank": 57,
       "net_rank": null,
       "kenpom_rank": 66,
-      "bpi_rank": 71,
+      "bpi_rank": 69,
       "sos_rank": 82
     },
     {
@@ -578,14 +578,24 @@
       "avg_rank": 58,
       "net_rank": null,
       "kenpom_rank": 40,
-      "bpi_rank": 25,
+      "bpi_rank": 24,
       "sos_rank": 65
+    },
+    {
+      "team": "Providence",
+      "record": "5-3",
+      "ap_rank": null,
+      "avg_rank": 59,
+      "net_rank": null,
+      "kenpom_rank": 51,
+      "bpi_rank": 55,
+      "sos_rank": 16
     },
     {
       "team": "Georgia",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 59,
+      "avg_rank": 60,
       "net_rank": null,
       "kenpom_rank": 59,
       "bpi_rank": 51,
@@ -595,21 +605,11 @@
       "team": "Purdue",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 60,
+      "avg_rank": 61,
       "net_rank": null,
       "kenpom_rank": 47,
       "bpi_rank": 41,
       "sos_rank": 8
-    },
-    {
-      "team": "Providence",
-      "record": "5-3",
-      "ap_rank": null,
-      "avg_rank": 61,
-      "net_rank": null,
-      "kenpom_rank": 53,
-      "bpi_rank": 55,
-      "sos_rank": 16
     },
     {
       "team": "VCU",
@@ -628,28 +628,28 @@
       "avg_rank": 63,
       "net_rank": null,
       "kenpom_rank": 62,
-      "bpi_rank": 67,
+      "bpi_rank": 68,
       "sos_rank": 42
-    },
-    {
-      "team": "Wisconsin",
-      "record": "5-2",
-      "ap_rank": null,
-      "avg_rank": 64,
-      "net_rank": null,
-      "kenpom_rank": 69,
-      "bpi_rank": 50,
-      "sos_rank": 51
     },
     {
       "team": "High Point",
       "record": "8-0",
       "ap_rank": null,
-      "avg_rank": 65,
+      "avg_rank": 64,
       "net_rank": null,
       "kenpom_rank": 64,
-      "bpi_rank": 63,
+      "bpi_rank": 62,
       "sos_rank": 322
+    },
+    {
+      "team": "Wisconsin",
+      "record": "5-2",
+      "ap_rank": null,
+      "avg_rank": 65,
+      "net_rank": null,
+      "kenpom_rank": 69,
+      "bpi_rank": 50,
+      "sos_rank": 51
     },
     {
       "team": "George Mason",
@@ -657,8 +657,8 @@
       "ap_rank": null,
       "avg_rank": 66,
       "net_rank": null,
-      "kenpom_rank": 91,
-      "bpi_rank": 80,
+      "kenpom_rank": 92,
+      "bpi_rank": 79,
       "sos_rank": 48
     },
     {
@@ -668,7 +668,7 @@
       "avg_rank": 67,
       "net_rank": null,
       "kenpom_rank": 67,
-      "bpi_rank": 88,
+      "bpi_rank": 87,
       "sos_rank": 235
     },
     {
@@ -677,7 +677,7 @@
       "ap_rank": null,
       "avg_rank": 68,
       "net_rank": null,
-      "kenpom_rank": 73,
+      "kenpom_rank": 72,
       "bpi_rank": 73,
       "sos_rank": 34
     },
@@ -698,7 +698,7 @@
       "avg_rank": 70,
       "net_rank": null,
       "kenpom_rank": 58,
-      "bpi_rank": 66,
+      "bpi_rank": 67,
       "sos_rank": 106
     },
     {
@@ -708,7 +708,7 @@
       "avg_rank": 71,
       "net_rank": null,
       "kenpom_rank": 87,
-      "bpi_rank": 87,
+      "bpi_rank": 86,
       "sos_rank": 45
     },
     {
@@ -722,70 +722,80 @@
       "sos_rank": 98
     },
     {
-      "team": "Villanova",
-      "record": "5-3",
-      "ap_rank": null,
-      "avg_rank": 73,
-      "net_rank": null,
-      "kenpom_rank": 54,
-      "bpi_rank": 57,
-      "sos_rank": 95
-    },
-    {
       "team": "New Mexico",
       "record": "5-2",
       "ap_rank": null,
-      "avg_rank": 74,
+      "avg_rank": 73,
       "net_rank": null,
-      "kenpom_rank": 74,
-      "bpi_rank": 70,
+      "kenpom_rank": 73,
+      "bpi_rank": 71,
       "sos_rank": 54
     },
     {
       "team": "Oregon",
       "record": "4-3",
       "ap_rank": null,
-      "avg_rank": 75,
+      "avg_rank": 74,
       "net_rank": null,
       "kenpom_rank": 60,
       "bpi_rank": 56,
       "sos_rank": 44
     },
     {
-      "team": "SMU",
+      "team": "Villanova",
+      "record": "5-3",
+      "ap_rank": null,
+      "avg_rank": 75,
+      "net_rank": null,
+      "kenpom_rank": 55,
+      "bpi_rank": 58,
+      "sos_rank": 95
+    },
+    {
+      "team": "California",
       "record": "6-2",
       "ap_rank": null,
       "avg_rank": 76,
+      "net_rank": null,
+      "kenpom_rank": 71,
+      "bpi_rank": 97,
+      "sos_rank": 46
+    },
+    {
+      "team": "SMU",
+      "record": "6-2",
+      "ap_rank": null,
+      "avg_rank": 77,
       "net_rank": null,
       "kenpom_rank": 83,
       "bpi_rank": 77,
       "sos_rank": 63
     },
     {
-      "team": "California",
+      "team": "Arizona State",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 77,
+      "avg_rank": 78,
       "net_rank": null,
-      "kenpom_rank": 71,
-      "bpi_rank": 98,
-      "sos_rank": 46
+      "kenpom_rank": 85,
+      "bpi_rank": 78,
+      "sos_rank": 73
     },
     {
       "team": "Oklahoma",
       "record": "5-2",
       "ap_rank": null,
-      "avg_rank": 78,
+      "avg_rank": 79,
       "net_rank": null,
-      "kenpom_rank": 78,
-      "bpi_rank": 68,
+      "kenpom_rank": 77,
+      "bpi_rank": 70,
       "sos_rank": 87
     },
     {
       "team": "Boston College",
       "record": "7-1",
       "ap_rank": null,
-      "avg_rank": 79,
+      "avg_rank": 80,
       "net_rank": null,
       "kenpom_rank": 96,
       "bpi_rank": 94,
@@ -795,21 +805,11 @@
       "team": "Georgetown",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 80,
+      "avg_rank": 81,
       "net_rank": null,
       "kenpom_rank": 81,
       "bpi_rank": 84,
       "sos_rank": 78
-    },
-    {
-      "team": "Wake Forest",
-      "record": "6-2",
-      "ap_rank": null,
-      "avg_rank": 81,
-      "net_rank": null,
-      "kenpom_rank": 80,
-      "bpi_rank": 75,
-      "sos_rank": 123
     },
     {
       "team": "Mississippi State",
@@ -817,89 +817,89 @@
       "ap_rank": null,
       "avg_rank": 82,
       "net_rank": null,
-      "kenpom_rank": 75,
+      "kenpom_rank": 74,
       "bpi_rank": 60,
       "sos_rank": 72
     },
     {
       "team": "Murray State",
-      "record": "6-1",
+      "record": "7-1",
       "ap_rank": null,
       "avg_rank": 83,
       "net_rank": null,
-      "kenpom_rank": 72,
-      "bpi_rank": 86,
+      "kenpom_rank": 75,
+      "bpi_rank": 90,
       "sos_rank": 238
     },
     {
-      "team": "Arizona State",
-      "record": "5-2",
+      "team": "Wake Forest",
+      "record": "6-2",
       "ap_rank": null,
       "avg_rank": 84,
       "net_rank": null,
-      "kenpom_rank": 85,
-      "bpi_rank": 79,
-      "sos_rank": 73
+      "kenpom_rank": 80,
+      "bpi_rank": 75,
+      "sos_rank": 123
+    },
+    {
+      "team": "Washington",
+      "record": "6-2",
+      "ap_rank": null,
+      "avg_rank": 85,
+      "net_rank": null,
+      "kenpom_rank": 94,
+      "bpi_rank": 88,
+      "sos_rank": 75
+    },
+    {
+      "team": "Miami (OH)",
+      "record": "6-0",
+      "ap_rank": null,
+      "avg_rank": 86,
+      "net_rank": null,
+      "kenpom_rank": 104,
+      "bpi_rank": 114,
+      "sos_rank": 132
     },
     {
       "team": "Saint Louis",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 85,
+      "avg_rank": 87,
       "net_rank": null,
       "kenpom_rank": 65,
       "bpi_rank": 53,
       "sos_rank": 57
     },
     {
-      "team": "Washington",
-      "record": "6-2",
-      "ap_rank": null,
-      "avg_rank": 86,
-      "net_rank": null,
-      "kenpom_rank": 94,
-      "bpi_rank": 89,
-      "sos_rank": 75
-    },
-    {
       "team": "Wyoming",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 87,
+      "avg_rank": 88,
       "net_rank": null,
       "kenpom_rank": 86,
       "bpi_rank": 83,
       "sos_rank": 122
     },
     {
-      "team": "Miami (OH)",
-      "record": "6-0",
+      "team": "Syracuse",
+      "record": "5-2",
       "ap_rank": null,
-      "avg_rank": 88,
+      "avg_rank": 89,
       "net_rank": null,
-      "kenpom_rank": 104,
-      "bpi_rank": 115,
-      "sos_rank": 132
+      "kenpom_rank": 91,
+      "bpi_rank": 81,
+      "sos_rank": 69
     },
     {
       "team": "UCF",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 89,
-      "net_rank": null,
-      "kenpom_rank": 77,
-      "bpi_rank": 96,
-      "sos_rank": 22
-    },
-    {
-      "team": "Syracuse",
-      "record": "5-2",
-      "ap_rank": null,
       "avg_rank": 90,
       "net_rank": null,
-      "kenpom_rank": 92,
-      "bpi_rank": 81,
-      "sos_rank": 69
+      "kenpom_rank": 78,
+      "bpi_rank": 96,
+      "sos_rank": 22
     },
     {
       "team": "Penn State",
@@ -928,7 +928,7 @@
       "avg_rank": 93,
       "net_rank": null,
       "kenpom_rank": 76,
-      "bpi_rank": 78,
+      "bpi_rank": 80,
       "sos_rank": 91
     },
     {
@@ -938,7 +938,7 @@
       "avg_rank": 94,
       "net_rank": null,
       "kenpom_rank": 95,
-      "bpi_rank": 97,
+      "bpi_rank": 98,
       "sos_rank": 108
     },
     {
@@ -948,7 +948,7 @@
       "avg_rank": 95,
       "net_rank": null,
       "kenpom_rank": 122,
-      "bpi_rank": 126,
+      "bpi_rank": 125,
       "sos_rank": 81
     },
     {
@@ -958,7 +958,7 @@
       "avg_rank": 96,
       "net_rank": null,
       "kenpom_rank": 89,
-      "bpi_rank": 90,
+      "bpi_rank": 89,
       "sos_rank": 79
     },
     {
@@ -978,28 +978,28 @@
       "avg_rank": 98,
       "net_rank": null,
       "kenpom_rank": 126,
-      "bpi_rank": 124,
+      "bpi_rank": 123,
       "sos_rank": 104
-    },
-    {
-      "team": "Rhode Island",
-      "record": "7-1",
-      "ap_rank": null,
-      "avg_rank": 99,
-      "net_rank": null,
-      "kenpom_rank": 107,
-      "bpi_rank": 129,
-      "sos_rank": 162
     },
     {
       "team": "UNC Wilmington",
       "record": "8-1",
       "ap_rank": null,
-      "avg_rank": 100,
+      "avg_rank": 99,
       "net_rank": null,
       "kenpom_rank": 118,
       "bpi_rank": 128,
       "sos_rank": 181
+    },
+    {
+      "team": "Rhode Island",
+      "record": "7-1",
+      "ap_rank": null,
+      "avg_rank": 100,
+      "net_rank": null,
+      "kenpom_rank": 109,
+      "bpi_rank": 129,
+      "sos_rank": 162
     },
     {
       "team": "South Florida",
@@ -1017,8 +1017,8 @@
       "ap_rank": null,
       "avg_rank": 102,
       "net_rank": null,
-      "kenpom_rank": 105,
-      "bpi_rank": 117,
+      "kenpom_rank": 106,
+      "bpi_rank": 116,
       "sos_rank": 102
     },
     {
@@ -1058,28 +1058,28 @@
       "avg_rank": 106,
       "net_rank": null,
       "kenpom_rank": 128,
-      "bpi_rank": 116,
+      "bpi_rank": 115,
       "sos_rank": 258
-    },
-    {
-      "team": "Maryland",
-      "record": "3-5",
-      "ap_rank": null,
-      "avg_rank": 107,
-      "net_rank": null,
-      "kenpom_rank": 79,
-      "bpi_rank": 62,
-      "sos_rank": 43
     },
     {
       "team": "Clemson",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 108,
+      "avg_rank": 107,
       "net_rank": null,
       "kenpom_rank": 90,
       "bpi_rank": 72,
       "sos_rank": 85
+    },
+    {
+      "team": "Maryland",
+      "record": "3-5",
+      "ap_rank": null,
+      "avg_rank": 108,
+      "net_rank": null,
+      "kenpom_rank": 79,
+      "bpi_rank": 63,
+      "sos_rank": 43
     },
     {
       "team": "UNLV",
@@ -1098,7 +1098,7 @@
       "avg_rank": 110,
       "net_rank": null,
       "kenpom_rank": 138,
-      "bpi_rank": 119,
+      "bpi_rank": 118,
       "sos_rank": 166
     },
     {
@@ -1138,7 +1138,7 @@
       "avg_rank": 114,
       "net_rank": null,
       "kenpom_rank": 129,
-      "bpi_rank": 112,
+      "bpi_rank": 111,
       "sos_rank": 174
     },
     {
@@ -1147,7 +1147,7 @@
       "ap_rank": null,
       "avg_rank": 115,
       "net_rank": null,
-      "kenpom_rank": 110,
+      "kenpom_rank": 111,
       "bpi_rank": 106,
       "sos_rank": 109
     },
@@ -1158,7 +1158,7 @@
       "avg_rank": 116,
       "net_rank": null,
       "kenpom_rank": 134,
-      "bpi_rank": 120,
+      "bpi_rank": 119,
       "sos_rank": 77
     },
     {
@@ -1187,8 +1187,8 @@
       "ap_rank": null,
       "avg_rank": 119,
       "net_rank": null,
-      "kenpom_rank": 106,
-      "bpi_rank": 110,
+      "kenpom_rank": 107,
+      "bpi_rank": 109,
       "sos_rank": 150
     },
     {
@@ -1198,7 +1198,7 @@
       "avg_rank": 120,
       "net_rank": null,
       "kenpom_rank": 124,
-      "bpi_rank": 136,
+      "bpi_rank": 137,
       "sos_rank": 216
     },
     {
@@ -1207,8 +1207,8 @@
       "ap_rank": null,
       "avg_rank": 121,
       "net_rank": null,
-      "kenpom_rank": 143,
-      "bpi_rank": 125,
+      "kenpom_rank": 144,
+      "bpi_rank": 124,
       "sos_rank": 252
     },
     {
@@ -1218,7 +1218,7 @@
       "avg_rank": 122,
       "net_rank": null,
       "kenpom_rank": 102,
-      "bpi_rank": 121,
+      "bpi_rank": 120,
       "sos_rank": 152
     },
     {
@@ -1242,24 +1242,24 @@
       "sos_rank": 66
     },
     {
+      "team": "Akron",
+      "record": "5-3",
+      "ap_rank": null,
+      "avg_rank": 125,
+      "net_rank": null,
+      "kenpom_rank": 120,
+      "bpi_rank": 113,
+      "sos_rank": 159
+    },
+    {
       "team": "Duquesne",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 125,
+      "avg_rank": 126,
       "net_rank": null,
       "kenpom_rank": 131,
       "bpi_rank": 165,
       "sos_rank": 111
-    },
-    {
-      "team": "Akron",
-      "record": "5-3",
-      "ap_rank": null,
-      "avg_rank": 126,
-      "net_rank": null,
-      "kenpom_rank": 120,
-      "bpi_rank": 114,
-      "sos_rank": 159
     },
     {
       "team": "Georgia Tech",
@@ -1267,55 +1267,35 @@
       "ap_rank": null,
       "avg_rank": 127,
       "net_rank": null,
-      "kenpom_rank": 144,
+      "kenpom_rank": 143,
       "bpi_rank": 157,
       "sos_rank": 112
-    },
-    {
-      "team": "Washington State",
-      "record": "4-4",
-      "ap_rank": null,
-      "avg_rank": 128,
-      "net_rank": null,
-      "kenpom_rank": 108,
-      "bpi_rank": 145,
-      "sos_rank": 27
     },
     {
       "team": "UC Irvine",
       "record": "4-3",
       "ap_rank": null,
-      "avg_rank": 129,
+      "avg_rank": 128,
       "net_rank": null,
-      "kenpom_rank": 109,
-      "bpi_rank": 113,
+      "kenpom_rank": 110,
+      "bpi_rank": 112,
       "sos_rank": 186
     },
     {
       "team": "Florida Atlantic",
       "record": "5-2",
       "ap_rank": null,
-      "avg_rank": 130,
+      "avg_rank": 129,
       "net_rank": null,
-      "kenpom_rank": 140,
+      "kenpom_rank": 139,
       "bpi_rank": 170,
       "sos_rank": 49
-    },
-    {
-      "team": "McNeese",
-      "record": "3-2",
-      "ap_rank": null,
-      "avg_rank": 131,
-      "net_rank": null,
-      "kenpom_rank": 121,
-      "bpi_rank": 109,
-      "sos_rank": 246
     },
     {
       "team": "Illinois State",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 132,
+      "avg_rank": 130,
       "net_rank": null,
       "kenpom_rank": 103,
       "bpi_rank": 99,
@@ -1325,31 +1305,51 @@
       "team": "UIC",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 133,
+      "avg_rank": 131,
       "net_rank": null,
       "kenpom_rank": 136,
-      "bpi_rank": 118,
+      "bpi_rank": 117,
       "sos_rank": 155
     },
     {
       "team": "Valparaiso",
       "record": "5-2",
       "ap_rank": null,
-      "avg_rank": 134,
+      "avg_rank": 132,
       "net_rank": null,
       "kenpom_rank": 145,
       "bpi_rank": 134,
       "sos_rank": 169
     },
     {
+      "team": "McNeese",
+      "record": "4-2",
+      "ap_rank": null,
+      "avg_rank": 133,
+      "net_rank": null,
+      "kenpom_rank": 121,
+      "bpi_rank": 126,
+      "sos_rank": 246
+    },
+    {
       "team": "Utah Valley",
       "record": "5-2",
       "ap_rank": null,
-      "avg_rank": 135,
+      "avg_rank": 134,
       "net_rank": null,
       "kenpom_rank": 135,
       "bpi_rank": 147,
       "sos_rank": 180
+    },
+    {
+      "team": "Washington State",
+      "record": "4-5",
+      "ap_rank": null,
+      "avg_rank": 135,
+      "net_rank": null,
+      "kenpom_rank": 105,
+      "bpi_rank": 141,
+      "sos_rank": 27
     },
     {
       "team": "Old Dominion",
@@ -1362,24 +1362,24 @@
       "sos_rank": 189
     },
     {
-      "team": "Loyola Chicago",
-      "record": "4-4",
-      "ap_rank": null,
-      "avg_rank": 137,
-      "net_rank": null,
-      "kenpom_rank": 123,
-      "bpi_rank": 131,
-      "sos_rank": 58
-    },
-    {
       "team": "Princeton",
       "record": "6-3",
       "ap_rank": null,
-      "avg_rank": 138,
+      "avg_rank": 137,
       "net_rank": null,
       "kenpom_rank": 150,
-      "bpi_rank": 143,
+      "bpi_rank": 142,
       "sos_rank": 134
+    },
+    {
+      "team": "Loyola Chicago",
+      "record": "4-4",
+      "ap_rank": null,
+      "avg_rank": 138,
+      "net_rank": null,
+      "kenpom_rank": 123,
+      "bpi_rank": 130,
+      "sos_rank": 58
     },
     {
       "team": "Appalachian State",
@@ -1388,7 +1388,7 @@
       "avg_rank": 139,
       "net_rank": null,
       "kenpom_rank": 162,
-      "bpi_rank": 144,
+      "bpi_rank": 143,
       "sos_rank": 110
     },
     {
@@ -1408,7 +1408,7 @@
       "avg_rank": 141,
       "net_rank": null,
       "kenpom_rank": 153,
-      "bpi_rank": 130,
+      "bpi_rank": 131,
       "sos_rank": 184
     },
     {
@@ -1418,128 +1418,128 @@
       "avg_rank": 142,
       "net_rank": null,
       "kenpom_rank": 127,
-      "bpi_rank": 111,
+      "bpi_rank": 110,
       "sos_rank": 30
-    },
-    {
-      "team": "San Jose State",
-      "record": "5-3",
-      "ap_rank": null,
-      "avg_rank": 143,
-      "net_rank": null,
-      "kenpom_rank": 130,
-      "bpi_rank": 167,
-      "sos_rank": 116
     },
     {
       "team": "Utah",
       "record": "3-3",
       "ap_rank": null,
-      "avg_rank": 144,
+      "avg_rank": 143,
       "net_rank": null,
       "kenpom_rank": 137,
-      "bpi_rank": 122,
+      "bpi_rank": 121,
       "sos_rank": 120
     },
     {
-      "team": "UAB",
+      "team": "San Jose State",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 145,
+      "avg_rank": 144,
       "net_rank": null,
-      "kenpom_rank": 154,
-      "bpi_rank": 158,
-      "sos_rank": 100
+      "kenpom_rank": 130,
+      "bpi_rank": 169,
+      "sos_rank": 116
     },
     {
       "team": "Liberty",
       "record": "5-4",
       "ap_rank": null,
+      "avg_rank": 145,
+      "net_rank": null,
+      "kenpom_rank": 140,
+      "bpi_rank": 122,
+      "sos_rank": 168
+    },
+    {
+      "team": "Montana State",
+      "record": "4-4",
+      "ap_rank": null,
       "avg_rank": 146,
       "net_rank": null,
-      "kenpom_rank": 139,
-      "bpi_rank": 123,
-      "sos_rank": 168
+      "kenpom_rank": 108,
+      "bpi_rank": 101,
+      "sos_rank": 286
+    },
+    {
+      "team": "UAB",
+      "record": "5-3",
+      "ap_rank": null,
+      "avg_rank": 147,
+      "net_rank": null,
+      "kenpom_rank": 154,
+      "bpi_rank": 161,
+      "sos_rank": 100
     },
     {
       "team": "Sam Houston",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 147,
+      "avg_rank": 148,
       "net_rank": null,
       "kenpom_rank": 115,
       "bpi_rank": 139,
       "sos_rank": 143
     },
     {
+      "team": "Kennesaw State",
+      "record": "6-3",
+      "ap_rank": null,
+      "avg_rank": 149,
+      "net_rank": null,
+      "kenpom_rank": 161,
+      "bpi_rank": 144,
+      "sos_rank": 194
+    },
+    {
       "team": "Fresno State",
       "record": "6-2",
       "ap_rank": null,
-      "avg_rank": 148,
+      "avg_rank": 150,
       "net_rank": null,
       "kenpom_rank": 156,
-      "bpi_rank": 230,
+      "bpi_rank": 231,
       "sos_rank": 55
+    },
+    {
+      "team": "Central Arkansas",
+      "record": "5-3",
+      "ap_rank": null,
+      "avg_rank": 151,
+      "net_rank": null,
+      "kenpom_rank": 132,
+      "bpi_rank": 136,
+      "sos_rank": 263
     },
     {
       "team": "Arkansas State",
       "record": "7-2",
       "ap_rank": null,
-      "avg_rank": 149,
+      "avg_rank": 152,
       "net_rank": null,
       "kenpom_rank": 170,
       "bpi_rank": 173,
       "sos_rank": 243
     },
     {
-      "team": "Central Arkansas",
-      "record": "5-3",
-      "ap_rank": null,
-      "avg_rank": 150,
-      "net_rank": null,
-      "kenpom_rank": 132,
-      "bpi_rank": 137,
-      "sos_rank": 263
-    },
-    {
       "team": "Middle Tennessee",
       "record": "7-2",
       "ap_rank": null,
-      "avg_rank": 151,
+      "avg_rank": 153,
       "net_rank": null,
-      "kenpom_rank": 176,
-      "bpi_rank": 187,
+      "kenpom_rank": 177,
+      "bpi_rank": 188,
       "sos_rank": 196
     },
     {
       "team": "Belmont",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 152,
-      "net_rank": null,
-      "kenpom_rank": 167,
-      "bpi_rank": 155,
-      "sos_rank": 115
-    },
-    {
-      "team": "Loyola Marymount",
-      "record": "5-4",
-      "ap_rank": null,
-      "avg_rank": 153,
-      "net_rank": null,
-      "kenpom_rank": 152,
-      "bpi_rank": 140,
-      "sos_rank": 125
-    },
-    {
-      "team": "Montana State",
-      "record": "3-4",
-      "ap_rank": null,
       "avg_rank": 154,
       "net_rank": null,
-      "kenpom_rank": 111,
-      "bpi_rank": 101,
-      "sos_rank": 286
+      "kenpom_rank": 166,
+      "bpi_rank": 155,
+      "sos_rank": 115
     },
     {
       "team": "Yale",
@@ -1547,29 +1547,29 @@
       "ap_rank": null,
       "avg_rank": 155,
       "net_rank": null,
-      "kenpom_rank": 168,
+      "kenpom_rank": 167,
       "bpi_rank": 146,
       "sos_rank": 128
+    },
+    {
+      "team": "Loyola Marymount",
+      "record": "5-4",
+      "ap_rank": null,
+      "avg_rank": 156,
+      "net_rank": null,
+      "kenpom_rank": 152,
+      "bpi_rank": 140,
+      "sos_rank": 125
     },
     {
       "team": "Massachusetts",
       "record": "4-2",
       "ap_rank": null,
-      "avg_rank": 156,
-      "net_rank": null,
-      "kenpom_rank": 157,
-      "bpi_rank": 159,
-      "sos_rank": 176
-    },
-    {
-      "team": "Kennesaw State",
-      "record": "5-3",
-      "ap_rank": null,
       "avg_rank": 157,
       "net_rank": null,
-      "kenpom_rank": 161,
-      "bpi_rank": 141,
-      "sos_rank": 194
+      "kenpom_rank": 157,
+      "bpi_rank": 158,
+      "sos_rank": 176
     },
     {
       "team": "Ohio",
@@ -1602,20 +1602,10 @@
       "sos_rank": 126
     },
     {
-      "team": "Drake",
-      "record": "5-4",
-      "ap_rank": null,
-      "avg_rank": 161,
-      "net_rank": null,
-      "kenpom_rank": 165,
-      "bpi_rank": 142,
-      "sos_rank": 137
-    },
-    {
       "team": "Towson",
       "record": "5-4",
       "ap_rank": null,
-      "avg_rank": 162,
+      "avg_rank": 161,
       "net_rank": null,
       "kenpom_rank": 158,
       "bpi_rank": 151,
@@ -1625,11 +1615,21 @@
       "team": "Rice",
       "record": "6-3",
       "ap_rank": null,
-      "avg_rank": 163,
+      "avg_rank": 162,
       "net_rank": null,
       "kenpom_rank": 173,
       "bpi_rank": 177,
       "sos_rank": 175
+    },
+    {
+      "team": "Drake",
+      "record": "5-4",
+      "ap_rank": null,
+      "avg_rank": 163,
+      "net_rank": null,
+      "kenpom_rank": 168,
+      "bpi_rank": 145,
+      "sos_rank": 137
     },
     {
       "team": "UC San Diego",
@@ -1662,24 +1662,24 @@
       "sos_rank": 288
     },
     {
-      "team": "Eastern Michigan",
-      "record": "5-2",
-      "ap_rank": null,
-      "avg_rank": 167,
-      "net_rank": null,
-      "kenpom_rank": 186,
-      "bpi_rank": 181,
-      "sos_rank": 177
-    },
-    {
       "team": "Marshall",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 168,
+      "avg_rank": 167,
       "net_rank": null,
       "kenpom_rank": 149,
       "bpi_rank": 148,
       "sos_rank": 158
+    },
+    {
+      "team": "Eastern Michigan",
+      "record": "5-2",
+      "ap_rank": null,
+      "avg_rank": 168,
+      "net_rank": null,
+      "kenpom_rank": 188,
+      "bpi_rank": 182,
+      "sos_rank": 177
     },
     {
       "team": "Hawaii",
@@ -1708,7 +1708,7 @@
       "avg_rank": 171,
       "net_rank": null,
       "kenpom_rank": 181,
-      "bpi_rank": 161,
+      "bpi_rank": 159,
       "sos_rank": 140
     },
     {
@@ -1747,8 +1747,8 @@
       "ap_rank": null,
       "avg_rank": 175,
       "net_rank": null,
-      "kenpom_rank": 191,
-      "bpi_rank": 188,
+      "kenpom_rank": 190,
+      "bpi_rank": 189,
       "sos_rank": 233
     },
     {
@@ -1768,7 +1768,7 @@
       "avg_rank": 177,
       "net_rank": null,
       "kenpom_rank": 203,
-      "bpi_rank": 168,
+      "bpi_rank": 167,
       "sos_rank": 191
     },
     {
@@ -1787,8 +1787,8 @@
       "ap_rank": null,
       "avg_rank": 179,
       "net_rank": null,
-      "kenpom_rank": 166,
-      "bpi_rank": 211,
+      "kenpom_rank": 165,
+      "bpi_rank": 212,
       "sos_rank": 249
     },
     {
@@ -1798,7 +1798,7 @@
       "avg_rank": 180,
       "net_rank": null,
       "kenpom_rank": 192,
-      "bpi_rank": 174,
+      "bpi_rank": 175,
       "sos_rank": 229
     },
     {
@@ -1808,7 +1808,7 @@
       "avg_rank": 181,
       "net_rank": null,
       "kenpom_rank": 183,
-      "bpi_rank": 210,
+      "bpi_rank": 209,
       "sos_rank": 197
     },
     {
@@ -1827,7 +1827,7 @@
       "ap_rank": null,
       "avg_rank": 183,
       "net_rank": null,
-      "kenpom_rank": 209,
+      "kenpom_rank": 210,
       "bpi_rank": 180,
       "sos_rank": 284
     },
@@ -1842,10 +1842,20 @@
       "sos_rank": 281
     },
     {
+      "team": "Houston Christian",
+      "record": "6-1",
+      "ap_rank": null,
+      "avg_rank": 185,
+      "net_rank": null,
+      "kenpom_rank": 186,
+      "bpi_rank": 237,
+      "sos_rank": 350
+    },
+    {
       "team": "St. Thomas",
       "record": "5-6",
       "ap_rank": null,
-      "avg_rank": 185,
+      "avg_rank": 186,
       "net_rank": null,
       "kenpom_rank": 151,
       "bpi_rank": 138,
@@ -1855,17 +1865,27 @@
       "team": "Portland State",
       "record": "5-4",
       "ap_rank": null,
-      "avg_rank": 186,
+      "avg_rank": 187,
       "net_rank": null,
       "kenpom_rank": 182,
       "bpi_rank": 153,
       "sos_rank": 326
     },
     {
+      "team": "Stony Brook",
+      "record": "5-2",
+      "ap_rank": null,
+      "avg_rank": 188,
+      "net_rank": null,
+      "kenpom_rank": 209,
+      "bpi_rank": 187,
+      "sos_rank": 340
+    },
+    {
       "team": "UC Riverside",
       "record": "4-3",
       "ap_rank": null,
-      "avg_rank": 187,
+      "avg_rank": 189,
       "net_rank": null,
       "kenpom_rank": 199,
       "bpi_rank": 194,
@@ -1875,31 +1895,11 @@
       "team": "East Tennessee State",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 188,
+      "avg_rank": 190,
       "net_rank": null,
       "kenpom_rank": 200,
       "bpi_rank": 172,
       "sos_rank": 218
-    },
-    {
-      "team": "Stony Brook",
-      "record": "5-2",
-      "ap_rank": null,
-      "avg_rank": 189,
-      "net_rank": null,
-      "kenpom_rank": 212,
-      "bpi_rank": 189,
-      "sos_rank": 340
-    },
-    {
-      "team": "Oral Roberts",
-      "record": "5-3",
-      "ap_rank": null,
-      "avg_rank": 190,
-      "net_rank": null,
-      "kenpom_rank": 231,
-      "bpi_rank": 196,
-      "sos_rank": 210
     },
     {
       "team": "UT Martin",
@@ -1907,29 +1907,29 @@
       "ap_rank": null,
       "avg_rank": 191,
       "net_rank": null,
-      "kenpom_rank": 190,
-      "bpi_rank": 176,
+      "kenpom_rank": 191,
+      "bpi_rank": 174,
       "sos_rank": 353
-    },
-    {
-      "team": "Houston Christian",
-      "record": "5-1",
-      "ap_rank": null,
-      "avg_rank": 192,
-      "net_rank": null,
-      "kenpom_rank": 189,
-      "bpi_rank": 241,
-      "sos_rank": 350
     },
     {
       "team": "Fairfield",
       "record": "6-2",
       "ap_rank": null,
+      "avg_rank": 192,
+      "net_rank": null,
+      "kenpom_rank": 234,
+      "bpi_rank": 226,
+      "sos_rank": 272
+    },
+    {
+      "team": "Oral Roberts",
+      "record": "5-3",
+      "ap_rank": null,
       "avg_rank": 193,
       "net_rank": null,
       "kenpom_rank": 236,
-      "bpi_rank": 226,
-      "sos_rank": 272
+      "bpi_rank": 199,
+      "sos_rank": 210
     },
     {
       "team": "Radford",
@@ -1938,7 +1938,7 @@
       "avg_rank": 194,
       "net_rank": null,
       "kenpom_rank": 180,
-      "bpi_rank": 175,
+      "bpi_rank": 176,
       "sos_rank": 211
     },
     {
@@ -1948,7 +1948,7 @@
       "avg_rank": 195,
       "net_rank": null,
       "kenpom_rank": 175,
-      "bpi_rank": 169,
+      "bpi_rank": 168,
       "sos_rank": 190
     },
     {
@@ -1958,7 +1958,7 @@
       "avg_rank": 196,
       "net_rank": null,
       "kenpom_rank": 216,
-      "bpi_rank": 197,
+      "bpi_rank": 196,
       "sos_rank": 133
     },
     {
@@ -1968,7 +1968,7 @@
       "avg_rank": 197,
       "net_rank": null,
       "kenpom_rank": 201,
-      "bpi_rank": 217,
+      "bpi_rank": 218,
       "sos_rank": 201
     },
     {
@@ -1977,7 +1977,7 @@
       "ap_rank": null,
       "avg_rank": 198,
       "net_rank": null,
-      "kenpom_rank": 211,
+      "kenpom_rank": 212,
       "bpi_rank": 202,
       "sos_rank": 224
     },
@@ -1987,7 +1987,7 @@
       "ap_rank": null,
       "avg_rank": 199,
       "net_rank": null,
-      "kenpom_rank": 249,
+      "kenpom_rank": 248,
       "bpi_rank": 215,
       "sos_rank": 295
     },
@@ -1997,7 +1997,7 @@
       "ap_rank": null,
       "avg_rank": 200,
       "net_rank": null,
-      "kenpom_rank": 233,
+      "kenpom_rank": 231,
       "bpi_rank": 222,
       "sos_rank": 321
     },
@@ -2008,7 +2008,7 @@
       "avg_rank": 201,
       "net_rank": null,
       "kenpom_rank": 197,
-      "bpi_rank": 212,
+      "bpi_rank": 214,
       "sos_rank": 130
     },
     {
@@ -2018,24 +2018,14 @@
       "avg_rank": 202,
       "net_rank": null,
       "kenpom_rank": 185,
-      "bpi_rank": 234,
+      "bpi_rank": 235,
       "sos_rank": 187
-    },
-    {
-      "team": "Missouri State",
-      "record": "5-1",
-      "ap_rank": null,
-      "avg_rank": 203,
-      "net_rank": null,
-      "kenpom_rank": 237,
-      "bpi_rank": 281,
-      "sos_rank": 142
     },
     {
       "team": "UC Davis",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 204,
+      "avg_rank": 203,
       "net_rank": null,
       "kenpom_rank": 222,
       "bpi_rank": 260,
@@ -2045,9 +2035,9 @@
       "team": "Indiana State",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 205,
+      "avg_rank": 204,
       "net_rank": null,
-      "kenpom_rank": 250,
+      "kenpom_rank": 249,
       "bpi_rank": 178,
       "sos_rank": 179
     },
@@ -2055,17 +2045,37 @@
       "team": "Cal State Northridge",
       "record": "2-4",
       "ap_rank": null,
-      "avg_rank": 206,
+      "avg_rank": 205,
       "net_rank": null,
-      "kenpom_rank": 177,
+      "kenpom_rank": 176,
       "bpi_rank": 191,
       "sos_rank": 253
+    },
+    {
+      "team": "Northern Iowa",
+      "record": "4-5",
+      "ap_rank": null,
+      "avg_rank": 206,
+      "net_rank": null,
+      "kenpom_rank": 217,
+      "bpi_rank": 211,
+      "sos_rank": 117
+    },
+    {
+      "team": "La Salle",
+      "record": "4-4",
+      "ap_rank": null,
+      "avg_rank": 207,
+      "net_rank": null,
+      "kenpom_rank": 240,
+      "bpi_rank": 232,
+      "sos_rank": 62
     },
     {
       "team": "Georgia State",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 207,
+      "avg_rank": 208,
       "net_rank": null,
       "kenpom_rank": 184,
       "bpi_rank": 193,
@@ -2075,31 +2085,21 @@
       "team": "East Carolina",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 208,
+      "avg_rank": 209,
       "net_rank": null,
-      "kenpom_rank": 220,
-      "bpi_rank": 209,
+      "kenpom_rank": 221,
+      "bpi_rank": 208,
       "sos_rank": 202
     },
     {
       "team": "South Dakota State",
       "record": "5-4",
       "ap_rank": null,
-      "avg_rank": 209,
+      "avg_rank": 210,
       "net_rank": null,
       "kenpom_rank": 213,
       "bpi_rank": 200,
       "sos_rank": 298
-    },
-    {
-      "team": "Northern Iowa",
-      "record": "4-5",
-      "ap_rank": null,
-      "avg_rank": 210,
-      "net_rank": null,
-      "kenpom_rank": 221,
-      "bpi_rank": 213,
-      "sos_rank": 117
     },
     {
       "team": "Jacksonville State",
@@ -2108,56 +2108,46 @@
       "avg_rank": 211,
       "net_rank": null,
       "kenpom_rank": 195,
-      "bpi_rank": 233,
+      "bpi_rank": 234,
       "sos_rank": 131
-    },
-    {
-      "team": "La Salle",
-      "record": "4-4",
-      "ap_rank": null,
-      "avg_rank": 212,
-      "net_rank": null,
-      "kenpom_rank": 242,
-      "bpi_rank": 236,
-      "sos_rank": 62
     },
     {
       "team": "Western Carolina",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 213,
+      "avg_rank": 212,
       "net_rank": null,
-      "kenpom_rank": 217,
-      "bpi_rank": 182,
+      "kenpom_rank": 218,
+      "bpi_rank": 183,
       "sos_rank": 149
     },
     {
       "team": "Texas A&M-CC",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 214,
+      "avg_rank": 213,
       "net_rank": null,
-      "kenpom_rank": 210,
-      "bpi_rank": 183,
+      "kenpom_rank": 211,
+      "bpi_rank": 181,
       "sos_rank": 200
     },
     {
       "team": "Elon",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 215,
+      "avg_rank": 214,
       "net_rank": null,
       "kenpom_rank": 198,
-      "bpi_rank": 208,
+      "bpi_rank": 207,
       "sos_rank": 161
     },
     {
       "team": "Southern Miss",
       "record": "5-4",
       "ap_rank": null,
-      "avg_rank": 216,
+      "avg_rank": 215,
       "net_rank": null,
-      "kenpom_rank": 247,
+      "kenpom_rank": 246,
       "bpi_rank": 240,
       "sos_rank": 146
     },
@@ -2165,17 +2155,17 @@
       "team": "Tarleton State",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 217,
+      "avg_rank": 216,
       "net_rank": null,
-      "kenpom_rank": 206,
-      "bpi_rank": 247,
+      "kenpom_rank": 207,
+      "bpi_rank": 248,
       "sos_rank": 312
     },
     {
       "team": "Merrimack",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 218,
+      "avg_rank": 217,
       "net_rank": null,
       "kenpom_rank": 204,
       "bpi_rank": 206,
@@ -2185,11 +2175,21 @@
       "team": "Central Michigan",
       "record": "4-3",
       "ap_rank": null,
+      "avg_rank": 218,
+      "net_rank": null,
+      "kenpom_rank": 237,
+      "bpi_rank": 250,
+      "sos_rank": 153
+    },
+    {
+      "team": "Mercer",
+      "record": "4-5",
+      "ap_rank": null,
       "avg_rank": 219,
       "net_rank": null,
-      "kenpom_rank": 238,
-      "bpi_rank": 249,
-      "sos_rank": 153
+      "kenpom_rank": 214,
+      "bpi_rank": 224,
+      "sos_rank": 171
     },
     {
       "team": "Tulane",
@@ -2202,20 +2202,10 @@
       "sos_rank": 147
     },
     {
-      "team": "Mercer",
-      "record": "4-5",
-      "ap_rank": null,
-      "avg_rank": 221,
-      "net_rank": null,
-      "kenpom_rank": 214,
-      "bpi_rank": 225,
-      "sos_rank": 171
-    },
-    {
       "team": "Howard",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 222,
+      "avg_rank": 221,
       "net_rank": null,
       "kenpom_rank": 172,
       "bpi_rank": 184,
@@ -2225,17 +2215,17 @@
       "team": "Troy",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 223,
+      "avg_rank": 222,
       "net_rank": null,
-      "kenpom_rank": 219,
-      "bpi_rank": 205,
+      "kenpom_rank": 220,
+      "bpi_rank": 204,
       "sos_rank": 157
     },
     {
       "team": "Tennessee State",
       "record": "2-4",
       "ap_rank": null,
-      "avg_rank": 224,
+      "avg_rank": 223,
       "net_rank": null,
       "kenpom_rank": 194,
       "bpi_rank": 195,
@@ -2245,21 +2235,31 @@
       "team": "UTRGV",
       "record": "4-3",
       "ap_rank": null,
-      "avg_rank": 225,
+      "avg_rank": 224,
       "net_rank": null,
-      "kenpom_rank": 241,
-      "bpi_rank": 242,
+      "kenpom_rank": 239,
+      "bpi_rank": 243,
       "sos_rank": 223
     },
     {
       "team": "Austin Peay",
       "record": "3-4",
       "ap_rank": null,
+      "avg_rank": 225,
+      "net_rank": null,
+      "kenpom_rank": 206,
+      "bpi_rank": 239,
+      "sos_rank": 195
+    },
+    {
+      "team": "South Alabama",
+      "record": "6-5",
+      "ap_rank": null,
       "avg_rank": 226,
       "net_rank": null,
-      "kenpom_rank": 207,
-      "bpi_rank": 238,
-      "sos_rank": 195
+      "kenpom_rank": 215,
+      "bpi_rank": 242,
+      "sos_rank": 278
     },
     {
       "team": "Abilene Christian",
@@ -2267,25 +2267,15 @@
       "ap_rank": null,
       "avg_rank": 227,
       "net_rank": null,
-      "kenpom_rank": 229,
-      "bpi_rank": 258,
+      "kenpom_rank": 235,
+      "bpi_rank": 261,
       "sos_rank": 285
-    },
-    {
-      "team": "South Alabama",
-      "record": "6-5",
-      "ap_rank": null,
-      "avg_rank": 228,
-      "net_rank": null,
-      "kenpom_rank": 215,
-      "bpi_rank": 243,
-      "sos_rank": 278
     },
     {
       "team": "Campbell",
       "record": "3-4",
       "ap_rank": null,
-      "avg_rank": 229,
+      "avg_rank": 228,
       "net_rank": null,
       "kenpom_rank": 224,
       "bpi_rank": 223,
@@ -2295,7 +2285,7 @@
       "team": "New Mexico State",
       "record": "2-6",
       "ap_rank": null,
-      "avg_rank": 230,
+      "avg_rank": 229,
       "net_rank": null,
       "kenpom_rank": 178,
       "bpi_rank": 229,
@@ -2305,27 +2295,27 @@
       "team": "Florida Gulf Coast",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 231,
+      "avg_rank": 230,
       "net_rank": null,
-      "kenpom_rank": 218,
-      "bpi_rank": 204,
+      "kenpom_rank": 219,
+      "bpi_rank": 205,
       "sos_rank": 296
     },
     {
       "team": "Hofstra",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 232,
+      "avg_rank": 231,
       "net_rank": null,
-      "kenpom_rank": 239,
-      "bpi_rank": 216,
+      "kenpom_rank": 238,
+      "bpi_rank": 217,
       "sos_rank": 148
     },
     {
       "team": "Harvard",
       "record": "3-6",
       "ap_rank": null,
-      "avg_rank": 233,
+      "avg_rank": 232,
       "net_rank": null,
       "kenpom_rank": 208,
       "bpi_rank": 227,
@@ -2335,11 +2325,21 @@
       "team": "Wofford",
       "record": "5-4",
       "ap_rank": null,
+      "avg_rank": 233,
+      "net_rank": null,
+      "kenpom_rank": 267,
+      "bpi_rank": 253,
+      "sos_rank": 183
+    },
+    {
+      "team": "Ball State",
+      "record": "3-4",
+      "ap_rank": null,
       "avg_rank": 234,
       "net_rank": null,
-      "kenpom_rank": 268,
-      "bpi_rank": 252,
-      "sos_rank": 183
+      "kenpom_rank": 244,
+      "bpi_rank": 220,
+      "sos_rank": 214
     },
     {
       "team": "Cal State Bakersfield",
@@ -2347,77 +2347,57 @@
       "ap_rank": null,
       "avg_rank": 235,
       "net_rank": null,
-      "kenpom_rank": 230,
-      "bpi_rank": 263,
+      "kenpom_rank": 229,
+      "bpi_rank": 264,
       "sos_rank": 271
-    },
-    {
-      "team": "Ball State",
-      "record": "3-4",
-      "ap_rank": null,
-      "avg_rank": 236,
-      "net_rank": null,
-      "kenpom_rank": 245,
-      "bpi_rank": 220,
-      "sos_rank": 214
     },
     {
       "team": "Portland",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 237,
+      "avg_rank": 236,
       "net_rank": null,
       "kenpom_rank": 227,
-      "bpi_rank": 239,
+      "bpi_rank": 241,
       "sos_rank": 213
     },
     {
       "team": "Milwaukee",
       "record": "2-6",
       "ap_rank": null,
-      "avg_rank": 238,
+      "avg_rank": 237,
       "net_rank": null,
-      "kenpom_rank": 234,
-      "bpi_rank": 198,
+      "kenpom_rank": 232,
+      "bpi_rank": 197,
       "sos_rank": 138
     },
     {
       "team": "Bradley",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 239,
+      "avg_rank": 238,
       "net_rank": null,
-      "kenpom_rank": 256,
-      "bpi_rank": 218,
+      "kenpom_rank": 255,
+      "bpi_rank": 216,
       "sos_rank": 167
     },
     {
       "team": "Lipscomb",
       "record": "4-6",
       "ap_rank": null,
-      "avg_rank": 240,
+      "avg_rank": 239,
       "net_rank": null,
-      "kenpom_rank": 225,
+      "kenpom_rank": 226,
       "bpi_rank": 201,
       "sos_rank": 293
-    },
-    {
-      "team": "Montana",
-      "record": "3-3",
-      "ap_rank": null,
-      "avg_rank": 241,
-      "net_rank": null,
-      "kenpom_rank": 263,
-      "bpi_rank": 207,
-      "sos_rank": 343
     },
     {
       "team": "The Citadel",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 242,
+      "avg_rank": 240,
       "net_rank": null,
-      "kenpom_rank": 273,
+      "kenpom_rank": 271,
       "bpi_rank": 274,
       "sos_rank": 248
     },
@@ -2425,19 +2405,19 @@
       "team": "Longwood",
       "record": "5-4",
       "ap_rank": null,
-      "avg_rank": 243,
+      "avg_rank": 241,
       "net_rank": null,
-      "kenpom_rank": 243,
-      "bpi_rank": 235,
+      "kenpom_rank": 241,
+      "bpi_rank": 236,
       "sos_rank": 344
     },
     {
       "team": "Eastern Kentucky",
       "record": "5-4",
       "ap_rank": null,
-      "avg_rank": 244,
+      "avg_rank": 242,
       "net_rank": null,
-      "kenpom_rank": 267,
+      "kenpom_rank": 266,
       "bpi_rank": 271,
       "sos_rank": 226
     },
@@ -2445,21 +2425,41 @@
       "team": "UTSA",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 245,
+      "avg_rank": 243,
       "net_rank": null,
-      "kenpom_rank": 254,
-      "bpi_rank": 266,
+      "kenpom_rank": 253,
+      "bpi_rank": 267,
       "sos_rank": 208
     },
     {
       "team": "Little Rock",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 246,
+      "avg_rank": 244,
       "net_rank": null,
       "kenpom_rank": 251,
       "bpi_rank": 259,
       "sos_rank": 260
+    },
+    {
+      "team": "Evansville",
+      "record": "4-4",
+      "ap_rank": null,
+      "avg_rank": 245,
+      "net_rank": null,
+      "kenpom_rank": 243,
+      "bpi_rank": 292,
+      "sos_rank": 164
+    },
+    {
+      "team": "Missouri State",
+      "record": "5-2",
+      "ap_rank": null,
+      "avg_rank": 246,
+      "net_rank": null,
+      "kenpom_rank": 293,
+      "bpi_rank": 304,
+      "sos_rank": 142
     },
     {
       "team": "Queens",
@@ -2468,7 +2468,7 @@
       "avg_rank": 247,
       "net_rank": null,
       "kenpom_rank": 223,
-      "bpi_rank": 237,
+      "bpi_rank": 238,
       "sos_rank": 291
     },
     {
@@ -2477,8 +2477,8 @@
       "ap_rank": null,
       "avg_rank": 248,
       "net_rank": null,
-      "kenpom_rank": 270,
-      "bpi_rank": 248,
+      "kenpom_rank": 269,
+      "bpi_rank": 249,
       "sos_rank": 323
     },
     {
@@ -2487,8 +2487,8 @@
       "ap_rank": null,
       "avg_rank": 249,
       "net_rank": null,
-      "kenpom_rank": 226,
-      "bpi_rank": 214,
+      "kenpom_rank": 225,
+      "bpi_rank": 213,
       "sos_rank": 139
     },
     {
@@ -2507,8 +2507,8 @@
       "ap_rank": null,
       "avg_rank": 251,
       "net_rank": null,
-      "kenpom_rank": 188,
-      "bpi_rank": 199,
+      "kenpom_rank": 189,
+      "bpi_rank": 198,
       "sos_rank": 240
     },
     {
@@ -2517,39 +2517,39 @@
       "ap_rank": null,
       "avg_rank": 252,
       "net_rank": null,
-      "kenpom_rank": 232,
-      "bpi_rank": 245,
+      "kenpom_rank": 230,
+      "bpi_rank": 246,
       "sos_rank": 204
     },
     {
-      "team": "Presbyterian",
+      "team": "Montana",
       "record": "3-4",
       "ap_rank": null,
       "avg_rank": 253,
       "net_rank": null,
       "kenpom_rank": 262,
-      "bpi_rank": 246,
+      "bpi_rank": 210,
+      "sos_rank": 343
+    },
+    {
+      "team": "Presbyterian",
+      "record": "3-4",
+      "ap_rank": null,
+      "avg_rank": 254,
+      "net_rank": null,
+      "kenpom_rank": 260,
+      "bpi_rank": 247,
       "sos_rank": 267
     },
     {
       "team": "Air Force",
       "record": "5-3",
       "ap_rank": null,
-      "avg_rank": 254,
-      "net_rank": null,
-      "kenpom_rank": 280,
-      "bpi_rank": 314,
-      "sos_rank": 151
-    },
-    {
-      "team": "Evansville",
-      "record": "3-4",
-      "ap_rank": null,
       "avg_rank": 255,
       "net_rank": null,
-      "kenpom_rank": 240,
-      "bpi_rank": 291,
-      "sos_rank": 164
+      "kenpom_rank": 279,
+      "bpi_rank": 314,
+      "sos_rank": 151
     },
     {
       "team": "North Carolina A&T",
@@ -2557,29 +2557,29 @@
       "ap_rank": null,
       "avg_rank": 256,
       "net_rank": null,
-      "kenpom_rank": 303,
-      "bpi_rank": 298,
+      "kenpom_rank": 304,
+      "bpi_rank": 297,
       "sos_rank": 206
-    },
-    {
-      "team": "UNC Greensboro",
-      "record": "4-4",
-      "ap_rank": null,
-      "avg_rank": 257,
-      "net_rank": null,
-      "kenpom_rank": 289,
-      "bpi_rank": 257,
-      "sos_rank": 228
     },
     {
       "team": "Youngstown State",
       "record": "4-4",
       "ap_rank": null,
+      "avg_rank": 257,
+      "net_rank": null,
+      "kenpom_rank": 256,
+      "bpi_rank": 273,
+      "sos_rank": 289
+    },
+    {
+      "team": "UNC Greensboro",
+      "record": "4-4",
+      "ap_rank": null,
       "avg_rank": 258,
       "net_rank": null,
-      "kenpom_rank": 257,
-      "bpi_rank": 272,
-      "sos_rank": 289
+      "kenpom_rank": 289,
+      "bpi_rank": 258,
+      "sos_rank": 228
     },
     {
       "team": "Idaho",
@@ -2587,8 +2587,8 @@
       "ap_rank": null,
       "avg_rank": 259,
       "net_rank": null,
-      "kenpom_rank": 252,
-      "bpi_rank": 251,
+      "kenpom_rank": 250,
+      "bpi_rank": 252,
       "sos_rank": 346
     },
     {
@@ -2597,8 +2597,8 @@
       "ap_rank": null,
       "avg_rank": 260,
       "net_rank": null,
-      "kenpom_rank": 260,
-      "bpi_rank": 262,
+      "kenpom_rank": 261,
+      "bpi_rank": 263,
       "sos_rank": 268
     },
     {
@@ -2607,49 +2607,49 @@
       "ap_rank": null,
       "avg_rank": 261,
       "net_rank": null,
-      "kenpom_rank": 258,
-      "bpi_rank": 224,
+      "kenpom_rank": 257,
+      "bpi_rank": 225,
       "sos_rank": 192
-    },
-    {
-      "team": "South Dakota",
-      "record": "5-5",
-      "ap_rank": null,
-      "avg_rank": 262,
-      "net_rank": null,
-      "kenpom_rank": 271,
-      "bpi_rank": 269,
-      "sos_rank": 290
     },
     {
       "team": "North Florida",
       "record": "5-4",
       "ap_rank": null,
-      "avg_rank": 263,
+      "avg_rank": 262,
       "net_rank": null,
-      "kenpom_rank": 276,
-      "bpi_rank": 300,
+      "kenpom_rank": 274,
+      "bpi_rank": 299,
       "sos_rank": 251
     },
     {
       "team": "Northeastern",
       "record": "2-6",
       "ap_rank": null,
-      "avg_rank": 264,
+      "avg_rank": 263,
       "net_rank": null,
-      "kenpom_rank": 244,
-      "bpi_rank": 250,
+      "kenpom_rank": 242,
+      "bpi_rank": 251,
       "sos_rank": 182
     },
     {
       "team": "Green Bay",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 265,
+      "avg_rank": 264,
       "net_rank": null,
-      "kenpom_rank": 266,
+      "kenpom_rank": 265,
       "bpi_rank": 255,
       "sos_rank": 302
+    },
+    {
+      "team": "Denver",
+      "record": "1-6",
+      "ap_rank": null,
+      "avg_rank": 265,
+      "net_rank": null,
+      "kenpom_rank": 233,
+      "bpi_rank": 230,
+      "sos_rank": 234
     },
     {
       "team": "North Alabama",
@@ -2657,19 +2657,19 @@
       "ap_rank": null,
       "avg_rank": 266,
       "net_rank": null,
-      "kenpom_rank": 281,
-      "bpi_rank": 327,
+      "kenpom_rank": 280,
+      "bpi_rank": 329,
       "sos_rank": 239
     },
     {
-      "team": "Denver",
-      "record": "1-6",
+      "team": "Jacksonville",
+      "record": "3-5",
       "ap_rank": null,
       "avg_rank": 267,
       "net_rank": null,
-      "kenpom_rank": 235,
-      "bpi_rank": 231,
-      "sos_rank": 234
+      "kenpom_rank": 259,
+      "bpi_rank": 288,
+      "sos_rank": 173
     },
     {
       "team": "Coastal Carolina",
@@ -2678,18 +2678,18 @@
       "avg_rank": 268,
       "net_rank": null,
       "kenpom_rank": 264,
-      "bpi_rank": 283,
+      "bpi_rank": 281,
       "sos_rank": 185
     },
     {
-      "team": "Jacksonville",
-      "record": "3-5",
+      "team": "Fairleigh Dickinson",
+      "record": "6-3",
       "ap_rank": null,
       "avg_rank": 269,
       "net_rank": null,
-      "kenpom_rank": 261,
-      "bpi_rank": 289,
-      "sos_rank": 173
+      "kenpom_rank": 305,
+      "bpi_rank": 298,
+      "sos_rank": 314
     },
     {
       "team": "Lafayette",
@@ -2697,29 +2697,29 @@
       "ap_rank": null,
       "avg_rank": 270,
       "net_rank": null,
-      "kenpom_rank": 269,
-      "bpi_rank": 288,
+      "kenpom_rank": 268,
+      "bpi_rank": 286,
       "sos_rank": 297
+    },
+    {
+      "team": "Kansas City",
+      "record": "5-5",
+      "ap_rank": null,
+      "avg_rank": 271,
+      "net_rank": null,
+      "kenpom_rank": 258,
+      "bpi_rank": 269,
+      "sos_rank": 339
     },
     {
       "team": "Dartmouth",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 271,
-      "net_rank": null,
-      "kenpom_rank": 314,
-      "bpi_rank": 264,
-      "sos_rank": 219
-    },
-    {
-      "team": "Louisiana",
-      "record": "2-5",
-      "ap_rank": null,
       "avg_rank": 272,
       "net_rank": null,
-      "kenpom_rank": 284,
-      "bpi_rank": 253,
-      "sos_rank": 156
+      "kenpom_rank": 313,
+      "bpi_rank": 265,
+      "sos_rank": 219
     },
     {
       "team": "Northern Arizona",
@@ -2737,49 +2737,49 @@
       "ap_rank": null,
       "avg_rank": 274,
       "net_rank": null,
-      "kenpom_rank": 265,
-      "bpi_rank": 265,
+      "kenpom_rank": 263,
+      "bpi_rank": 266,
       "sos_rank": 212
     },
     {
-      "team": "Quinnipiac",
-      "record": "3-5",
+      "team": "Louisiana",
+      "record": "2-5",
       "ap_rank": null,
       "avg_rank": 275,
       "net_rank": null,
-      "kenpom_rank": 286,
-      "bpi_rank": 267,
-      "sos_rank": 217
-    },
-    {
-      "team": "North Dakota",
-      "record": "5-4",
-      "ap_rank": null,
-      "avg_rank": 276,
-      "net_rank": null,
-      "kenpom_rank": 295,
-      "bpi_rank": 293,
-      "sos_rank": 300
+      "kenpom_rank": 284,
+      "bpi_rank": 257,
+      "sos_rank": 156
     },
     {
       "team": "Iona",
       "record": "3-6",
       "ap_rank": null,
-      "avg_rank": 277,
+      "avg_rank": 276,
       "net_rank": null,
-      "kenpom_rank": 278,
+      "kenpom_rank": 275,
       "bpi_rank": 256,
       "sos_rank": 225
     },
     {
-      "team": "Utah Tech",
-      "record": "2-6",
+      "team": "North Dakota",
+      "record": "5-4",
+      "ap_rank": null,
+      "avg_rank": 277,
+      "net_rank": null,
+      "kenpom_rank": 297,
+      "bpi_rank": 291,
+      "sos_rank": 300
+    },
+    {
+      "team": "Quinnipiac",
+      "record": "3-5",
       "ap_rank": null,
       "avg_rank": 278,
       "net_rank": null,
-      "kenpom_rank": 253,
-      "bpi_rank": 232,
-      "sos_rank": 304
+      "kenpom_rank": 286,
+      "bpi_rank": 268,
+      "sos_rank": 217
     },
     {
       "team": "Georgia Southern",
@@ -2787,15 +2787,35 @@
       "ap_rank": null,
       "avg_rank": 279,
       "net_rank": null,
-      "kenpom_rank": 272,
-      "bpi_rank": 277,
+      "kenpom_rank": 270,
+      "bpi_rank": 276,
       "sos_rank": 188
+    },
+    {
+      "team": "South Dakota",
+      "record": "5-6",
+      "ap_rank": null,
+      "avg_rank": 280,
+      "net_rank": null,
+      "kenpom_rank": 277,
+      "bpi_rank": 278,
+      "sos_rank": 290
+    },
+    {
+      "team": "Utah Tech",
+      "record": "2-6",
+      "ap_rank": null,
+      "avg_rank": 281,
+      "net_rank": null,
+      "kenpom_rank": 252,
+      "bpi_rank": 233,
+      "sos_rank": 304
     },
     {
       "team": "Southern Utah",
       "record": "3-6",
       "ap_rank": null,
-      "avg_rank": 280,
+      "avg_rank": 282,
       "net_rank": null,
       "kenpom_rank": 285,
       "bpi_rank": 221,
@@ -2805,7 +2825,7 @@
       "team": "East Texas A&M",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 281,
+      "avg_rank": 283,
       "net_rank": null,
       "kenpom_rank": 283,
       "bpi_rank": 309,
@@ -2815,31 +2835,11 @@
       "team": "Charleston Southern",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 282,
-      "net_rank": null,
-      "kenpom_rank": 277,
-      "bpi_rank": 270,
-      "sos_rank": 319
-    },
-    {
-      "team": "Kansas City",
-      "record": "4-5",
-      "ap_rank": null,
-      "avg_rank": 283,
-      "net_rank": null,
-      "kenpom_rank": 259,
-      "bpi_rank": 275,
-      "sos_rank": 339
-    },
-    {
-      "team": "Fairleigh Dickinson",
-      "record": "5-3",
-      "ap_rank": null,
       "avg_rank": 284,
       "net_rank": null,
-      "kenpom_rank": 306,
-      "bpi_rank": 301,
-      "sos_rank": 314
+      "kenpom_rank": 276,
+      "bpi_rank": 270,
+      "sos_rank": 319
     },
     {
       "team": "Bryant",
@@ -2847,49 +2847,49 @@
       "ap_rank": null,
       "avg_rank": 285,
       "net_rank": null,
-      "kenpom_rank": 275,
-      "bpi_rank": 303,
+      "kenpom_rank": 273,
+      "bpi_rank": 302,
       "sos_rank": 261
-    },
-    {
-      "team": "Brown",
-      "record": "3-6",
-      "ap_rank": null,
-      "avg_rank": 286,
-      "net_rank": null,
-      "kenpom_rank": 293,
-      "bpi_rank": 261,
-      "sos_rank": 220
     },
     {
       "team": "Robert Morris",
       "record": "2-6",
       "ap_rank": null,
-      "avg_rank": 287,
+      "avg_rank": 286,
       "net_rank": null,
-      "kenpom_rank": 274,
-      "bpi_rank": 244,
+      "kenpom_rank": 272,
+      "bpi_rank": 245,
       "sos_rank": 270
     },
     {
-      "team": "VMI",
-      "record": "5-4",
+      "team": "Brown",
+      "record": "3-6",
       "ap_rank": null,
-      "avg_rank": 288,
+      "avg_rank": 287,
       "net_rank": null,
-      "kenpom_rank": 298,
-      "bpi_rank": 311,
-      "sos_rank": 294
+      "kenpom_rank": 294,
+      "bpi_rank": 262,
+      "sos_rank": 220
     },
     {
       "team": "Marist",
       "record": "3-4",
       "ap_rank": null,
+      "avg_rank": 288,
+      "net_rank": null,
+      "kenpom_rank": 308,
+      "bpi_rank": 275,
+      "sos_rank": 244
+    },
+    {
+      "team": "VMI",
+      "record": "5-4",
+      "ap_rank": null,
       "avg_rank": 289,
       "net_rank": null,
-      "kenpom_rank": 307,
-      "bpi_rank": 276,
-      "sos_rank": 244
+      "kenpom_rank": 300,
+      "bpi_rank": 311,
+      "sos_rank": 294
     },
     {
       "team": "North Dakota State",
@@ -2897,29 +2897,29 @@
       "ap_rank": null,
       "avg_rank": 290,
       "net_rank": null,
-      "kenpom_rank": 246,
+      "kenpom_rank": 247,
       "bpi_rank": 254,
       "sos_rank": 265
-    },
-    {
-      "team": "Southeastern Louisiana",
-      "record": "3-4",
-      "ap_rank": null,
-      "avg_rank": 291,
-      "net_rank": null,
-      "kenpom_rank": 291,
-      "bpi_rank": 302,
-      "sos_rank": 222
     },
     {
       "team": "New Hampshire",
       "record": "5-4",
       "ap_rank": null,
+      "avg_rank": 291,
+      "net_rank": null,
+      "kenpom_rank": 312,
+      "bpi_rank": 283,
+      "sos_rank": 331
+    },
+    {
+      "team": "Southeastern Louisiana",
+      "record": "3-4",
+      "ap_rank": null,
       "avg_rank": 292,
       "net_rank": null,
-      "kenpom_rank": 313,
-      "bpi_rank": 284,
-      "sos_rank": 331
+      "kenpom_rank": 292,
+      "bpi_rank": 300,
+      "sos_rank": 222
     },
     {
       "team": "Bellarmine",
@@ -2927,8 +2927,8 @@
       "ap_rank": null,
       "avg_rank": 293,
       "net_rank": null,
-      "kenpom_rank": 255,
-      "bpi_rank": 294,
+      "kenpom_rank": 254,
+      "bpi_rank": 293,
       "sos_rank": 313
     },
     {
@@ -2937,59 +2937,59 @@
       "ap_rank": null,
       "avg_rank": 294,
       "net_rank": null,
-      "kenpom_rank": 296,
-      "bpi_rank": 273,
+      "kenpom_rank": 298,
+      "bpi_rank": 272,
       "sos_rank": 327
-    },
-    {
-      "team": "Northern Kentucky",
-      "record": "3-5",
-      "ap_rank": null,
-      "avg_rank": 295,
-      "net_rank": null,
-      "kenpom_rank": 287,
-      "bpi_rank": 292,
-      "sos_rank": 292
     },
     {
       "team": "Oakland",
       "record": "1-8",
       "ap_rank": null,
+      "avg_rank": 295,
+      "net_rank": null,
+      "kenpom_rank": 245,
+      "bpi_rank": 277,
+      "sos_rank": 136
+    },
+    {
+      "team": "Northern Kentucky",
+      "record": "3-5",
+      "ap_rank": null,
       "avg_rank": 296,
       "net_rank": null,
-      "kenpom_rank": 248,
-      "bpi_rank": 278,
-      "sos_rank": 136
+      "kenpom_rank": 288,
+      "bpi_rank": 290,
+      "sos_rank": 292
+    },
+    {
+      "team": "Lindenwood",
+      "record": "3-6",
+      "ap_rank": null,
+      "avg_rank": 297,
+      "net_rank": null,
+      "kenpom_rank": 282,
+      "bpi_rank": 244,
+      "sos_rank": 349
     },
     {
       "team": "Cleveland State",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 297,
+      "avg_rank": 298,
       "net_rank": null,
-      "kenpom_rank": 301,
-      "bpi_rank": 322,
+      "kenpom_rank": 302,
+      "bpi_rank": 323,
       "sos_rank": 245
     },
     {
       "team": "SIU Edwardsville",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 298,
-      "net_rank": null,
-      "kenpom_rank": 279,
-      "bpi_rank": 286,
-      "sos_rank": 355
-    },
-    {
-      "team": "IUPUI",
-      "record": "4-4",
-      "ap_rank": null,
       "avg_rank": 299,
       "net_rank": null,
-      "kenpom_rank": 294,
-      "bpi_rank": 310,
-      "sos_rank": 334
+      "kenpom_rank": 278,
+      "bpi_rank": 284,
+      "sos_rank": 355
     },
     {
       "team": "Stetson",
@@ -2997,37 +2997,27 @@
       "ap_rank": null,
       "avg_rank": 300,
       "net_rank": null,
-      "kenpom_rank": 300,
-      "bpi_rank": 290,
+      "kenpom_rank": 301,
+      "bpi_rank": 289,
       "sos_rank": 135
     },
     {
-      "team": "Binghamton",
-      "record": "5-3",
+      "team": "IUPUI",
+      "record": "4-4",
       "ap_rank": null,
       "avg_rank": 301,
       "net_rank": null,
-      "kenpom_rank": 311,
-      "bpi_rank": 305,
-      "sos_rank": 359
-    },
-    {
-      "team": "Navy",
-      "record": "6-4",
-      "ap_rank": null,
-      "avg_rank": 302,
-      "net_rank": null,
-      "kenpom_rank": 329,
-      "bpi_rank": 299,
-      "sos_rank": 351
+      "kenpom_rank": 295,
+      "bpi_rank": 310,
+      "sos_rank": 334
     },
     {
       "team": "Omaha",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 303,
+      "avg_rank": 302,
       "net_rank": null,
-      "kenpom_rank": 299,
+      "kenpom_rank": 296,
       "bpi_rank": 328,
       "sos_rank": 236
     },
@@ -3035,51 +3025,61 @@
       "team": "Idaho State",
       "record": "2-5",
       "ap_rank": null,
-      "avg_rank": 304,
+      "avg_rank": 303,
       "net_rank": null,
-      "kenpom_rank": 288,
-      "bpi_rank": 285,
+      "kenpom_rank": 287,
+      "bpi_rank": 282,
       "sos_rank": 317
     },
     {
-      "team": "Southeast Missouri State",
-      "record": "3-5",
+      "team": "Navy",
+      "record": "6-4",
       "ap_rank": null,
-      "avg_rank": 305,
+      "avg_rank": 304,
       "net_rank": null,
-      "kenpom_rank": 310,
-      "bpi_rank": 282,
-      "sos_rank": 310
+      "kenpom_rank": 329,
+      "bpi_rank": 303,
+      "sos_rank": 351
     },
     {
       "team": "Sacred Heart",
       "record": "3-4",
       "ap_rank": null,
-      "avg_rank": 306,
+      "avg_rank": 305,
       "net_rank": null,
       "kenpom_rank": 324,
-      "bpi_rank": 295,
+      "bpi_rank": 294,
       "sos_rank": 266
     },
     {
       "team": "Nicholls",
       "record": "2-6",
       "ap_rank": null,
-      "avg_rank": 307,
+      "avg_rank": 306,
       "net_rank": null,
-      "kenpom_rank": 305,
-      "bpi_rank": 287,
+      "kenpom_rank": 307,
+      "bpi_rank": 285,
       "sos_rank": 230
     },
     {
       "team": "Northwestern State",
       "record": "2-5",
       "ap_rank": null,
+      "avg_rank": 307,
+      "net_rank": null,
+      "kenpom_rank": 299,
+      "bpi_rank": 305,
+      "sos_rank": 250
+    },
+    {
+      "team": "Binghamton",
+      "record": "5-4",
+      "ap_rank": null,
       "avg_rank": 308,
       "net_rank": null,
-      "kenpom_rank": 297,
+      "kenpom_rank": 316,
       "bpi_rank": 306,
-      "sos_rank": 250
+      "sos_rank": 359
     },
     {
       "team": "Army",
@@ -3102,34 +3102,34 @@
       "sos_rank": 221
     },
     {
-      "team": "Maine",
-      "record": "4-6",
+      "team": "UNC Asheville",
+      "record": "3-6",
       "ap_rank": null,
       "avg_rank": 311,
       "net_rank": null,
-      "kenpom_rank": 319,
-      "bpi_rank": 313,
-      "sos_rank": 276
+      "kenpom_rank": 309,
+      "bpi_rank": 295,
+      "sos_rank": 305
     },
     {
-      "team": "UNC Asheville",
+      "team": "Southeast Missouri State",
       "record": "3-6",
       "ap_rank": null,
       "avg_rank": 312,
       "net_rank": null,
-      "kenpom_rank": 308,
-      "bpi_rank": 297,
-      "sos_rank": 305
+      "kenpom_rank": 315,
+      "bpi_rank": 287,
+      "sos_rank": 310
     },
     {
-      "team": "LSU New Orleans",
-      "record": "3-4",
+      "team": "Maine",
+      "record": "4-6",
       "ap_rank": null,
       "avg_rank": 313,
       "net_rank": null,
-      "kenpom_rank": 309,
-      "bpi_rank": 338,
-      "sos_rank": 198
+      "kenpom_rank": 321,
+      "bpi_rank": 313,
+      "sos_rank": 276
     },
     {
       "team": "LIU",
@@ -3137,29 +3137,29 @@
       "ap_rank": null,
       "avg_rank": 314,
       "net_rank": null,
-      "kenpom_rank": 282,
+      "kenpom_rank": 281,
       "bpi_rank": 307,
       "sos_rank": 170
+    },
+    {
+      "team": "LSU New Orleans",
+      "record": "3-4",
+      "ap_rank": null,
+      "avg_rank": 315,
+      "net_rank": null,
+      "kenpom_rank": 310,
+      "bpi_rank": 339,
+      "sos_rank": 198
     },
     {
       "team": "Alabama A&M",
       "record": "4-3",
       "ap_rank": null,
-      "avg_rank": 315,
-      "net_rank": null,
-      "kenpom_rank": 304,
-      "bpi_rank": 316,
-      "sos_rank": 365
-    },
-    {
-      "team": "Mercyhurst",
-      "record": "4-5",
-      "ap_rank": null,
       "avg_rank": 316,
       "net_rank": null,
-      "kenpom_rank": 318,
-      "bpi_rank": 312,
-      "sos_rank": 352
+      "kenpom_rank": 306,
+      "bpi_rank": 316,
+      "sos_rank": 365
     },
     {
       "team": "New Haven",
@@ -3167,19 +3167,19 @@
       "ap_rank": null,
       "avg_rank": 317,
       "net_rank": null,
-      "kenpom_rank": 338,
+      "kenpom_rank": 336,
       "bpi_rank": 321,
       "sos_rank": 360
     },
     {
-      "team": "Le Moyne",
-      "record": "4-6",
+      "team": "Mercyhurst",
+      "record": "4-5",
       "ap_rank": null,
       "avg_rank": 318,
       "net_rank": null,
-      "kenpom_rank": 316,
-      "bpi_rank": 315,
-      "sos_rank": 342
+      "kenpom_rank": 320,
+      "bpi_rank": 312,
+      "sos_rank": 352
     },
     {
       "team": "Wagner",
@@ -3188,18 +3188,18 @@
       "avg_rank": 319,
       "net_rank": null,
       "kenpom_rank": 331,
-      "bpi_rank": 304,
+      "bpi_rank": 301,
       "sos_rank": 254
     },
     {
-      "team": "Lindenwood",
-      "record": "2-6",
+      "team": "Le Moyne",
+      "record": "4-6",
       "ap_rank": null,
       "avg_rank": 320,
       "net_rank": null,
-      "kenpom_rank": 321,
-      "bpi_rank": 268,
-      "sos_rank": 349
+      "kenpom_rank": 317,
+      "bpi_rank": 315,
+      "sos_rank": 342
     },
     {
       "team": "Manhattan",
@@ -3207,7 +3207,7 @@
       "ap_rank": null,
       "avg_rank": 321,
       "net_rank": null,
-      "kenpom_rank": 315,
+      "kenpom_rank": 314,
       "bpi_rank": 324,
       "sos_rank": 329
     },
@@ -3217,7 +3217,7 @@
       "ap_rank": null,
       "avg_rank": 322,
       "net_rank": null,
-      "kenpom_rank": 337,
+      "kenpom_rank": 338,
       "bpi_rank": 318,
       "sos_rank": 345
     },
@@ -3238,7 +3238,7 @@
       "avg_rank": 324,
       "net_rank": null,
       "kenpom_rank": 328,
-      "bpi_rank": 331,
+      "bpi_rank": 332,
       "sos_rank": 299
     },
     {
@@ -3252,34 +3252,34 @@
       "sos_rank": 309
     },
     {
-      "team": "Weber State",
-      "record": "2-6",
-      "ap_rank": null,
-      "avg_rank": 326,
-      "net_rank": null,
-      "kenpom_rank": 322,
-      "bpi_rank": 329,
-      "sos_rank": 264
-    },
-    {
       "team": "West Florida",
       "record": "3-6",
       "ap_rank": null,
-      "avg_rank": 327,
+      "avg_rank": 326,
       "net_rank": null,
       "kenpom_rank": 333,
       "bpi_rank": 317,
       "sos_rank": 328
     },
     {
-      "team": "Chicago State",
-      "record": "3-6",
+      "team": "Weber State",
+      "record": "2-6",
+      "ap_rank": null,
+      "avg_rank": 327,
+      "net_rank": null,
+      "kenpom_rank": 322,
+      "bpi_rank": 330,
+      "sos_rank": 264
+    },
+    {
+      "team": "Incarnate Word",
+      "record": "1-7",
       "ap_rank": null,
       "avg_rank": 328,
       "net_rank": null,
-      "kenpom_rank": 320,
-      "bpi_rank": 337,
-      "sos_rank": 306
+      "kenpom_rank": 323,
+      "bpi_rank": 322,
+      "sos_rank": 163
     },
     {
       "team": "Jackson State",
@@ -3287,19 +3287,19 @@
       "ap_rank": null,
       "avg_rank": 329,
       "net_rank": null,
-      "kenpom_rank": 312,
-      "bpi_rank": 333,
+      "kenpom_rank": 311,
+      "bpi_rank": 334,
       "sos_rank": 335
     },
     {
-      "team": "Incarnate Word",
-      "record": "1-7",
+      "team": "Chicago State",
+      "record": "3-7",
       "ap_rank": null,
       "avg_rank": 330,
       "net_rank": null,
-      "kenpom_rank": 323,
-      "bpi_rank": 323,
-      "sos_rank": 163
+      "kenpom_rank": 318,
+      "bpi_rank": 335,
+      "sos_rank": 306
     },
     {
       "team": "Albany",
@@ -3307,8 +3307,8 @@
       "ap_rank": null,
       "avg_rank": 331,
       "net_rank": null,
-      "kenpom_rank": 343,
-      "bpi_rank": 335,
+      "kenpom_rank": 345,
+      "bpi_rank": 337,
       "sos_rank": 316
     },
     {
@@ -3317,7 +3317,7 @@
       "ap_rank": null,
       "avg_rank": 332,
       "net_rank": null,
-      "kenpom_rank": 302,
+      "kenpom_rank": 303,
       "bpi_rank": 325,
       "sos_rank": 308
     },
@@ -3328,7 +3328,7 @@
       "avg_rank": 333,
       "net_rank": null,
       "kenpom_rank": 339,
-      "bpi_rank": 332,
+      "bpi_rank": 333,
       "sos_rank": 273
     },
     {
@@ -3338,58 +3338,58 @@
       "avg_rank": 334,
       "net_rank": null,
       "kenpom_rank": 327,
-      "bpi_rank": 330,
+      "bpi_rank": 331,
       "sos_rank": 205
-    },
-    {
-      "team": "Prairie View A&M",
-      "record": "2-6",
-      "ap_rank": null,
-      "avg_rank": 335,
-      "net_rank": null,
-      "kenpom_rank": 317,
-      "bpi_rank": 345,
-      "sos_rank": 320
     },
     {
       "team": "ULM",
       "record": "2-8",
       "ap_rank": null,
+      "avg_rank": 335,
+      "net_rank": null,
+      "kenpom_rank": 337,
+      "bpi_rank": 346,
+      "sos_rank": 141
+    },
+    {
+      "team": "Prairie View A&M",
+      "record": "2-6",
+      "ap_rank": null,
       "avg_rank": 336,
       "net_rank": null,
-      "kenpom_rank": 336,
-      "bpi_rank": 347,
-      "sos_rank": 141
+      "kenpom_rank": 319,
+      "bpi_rank": 344,
+      "sos_rank": 320
+    },
+    {
+      "team": "Coppin State",
+      "record": "2-7",
+      "ap_rank": null,
+      "avg_rank": 337,
+      "net_rank": null,
+      "kenpom_rank": 346,
+      "bpi_rank": 327,
+      "sos_rank": 277
     },
     {
       "team": "South Carolina State",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 337,
+      "avg_rank": 338,
       "net_rank": null,
-      "kenpom_rank": 344,
-      "bpi_rank": 334,
+      "kenpom_rank": 343,
+      "bpi_rank": 336,
       "sos_rank": 357
     },
     {
       "team": "Stonehill",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 338,
+      "avg_rank": 339,
       "net_rank": null,
       "kenpom_rank": 342,
       "bpi_rank": 348,
       "sos_rank": 333
-    },
-    {
-      "team": "Loyola Maryland",
-      "record": "2-5",
-      "ap_rank": null,
-      "avg_rank": 339,
-      "net_rank": null,
-      "kenpom_rank": 352,
-      "bpi_rank": 336,
-      "sos_rank": 259
     },
     {
       "team": "North Carolina Central",
@@ -3402,10 +3402,20 @@
       "sos_rank": 354
     },
     {
+      "team": "Loyola Maryland",
+      "record": "3-5",
+      "ap_rank": null,
+      "avg_rank": 341,
+      "net_rank": null,
+      "kenpom_rank": 352,
+      "bpi_rank": 350,
+      "sos_rank": 259
+    },
+    {
       "team": "Bucknell",
       "record": "1-8",
       "ap_rank": null,
-      "avg_rank": 341,
+      "avg_rank": 342,
       "net_rank": null,
       "kenpom_rank": 335,
       "bpi_rank": 341,
@@ -3415,21 +3425,11 @@
       "team": "Southern Indiana",
       "record": "2-7",
       "ap_rank": null,
-      "avg_rank": 342,
+      "avg_rank": 343,
       "net_rank": null,
       "kenpom_rank": 326,
       "bpi_rank": 326,
       "sos_rank": 361
-    },
-    {
-      "team": "West Georgia",
-      "record": "2-6",
-      "ap_rank": null,
-      "avg_rank": 343,
-      "net_rank": null,
-      "kenpom_rank": 350,
-      "bpi_rank": 339,
-      "sos_rank": 282
     },
     {
       "team": "Niagara",
@@ -3442,12 +3442,22 @@
       "sos_rank": 325
     },
     {
-      "team": "Gardner-Webb",
+      "team": "West Georgia",
       "record": "2-6",
       "ap_rank": null,
       "avg_rank": 345,
       "net_rank": null,
-      "kenpom_rank": 345,
+      "kenpom_rank": 350,
+      "bpi_rank": 340,
+      "sos_rank": 282
+    },
+    {
+      "team": "Gardner-Webb",
+      "record": "2-6",
+      "ap_rank": null,
+      "avg_rank": 346,
+      "net_rank": null,
+      "kenpom_rank": 344,
       "bpi_rank": 349,
       "sos_rank": 269
     },
@@ -3455,7 +3465,7 @@
       "team": "Norfolk State",
       "record": "2-7",
       "ap_rank": null,
-      "avg_rank": 346,
+      "avg_rank": 347,
       "net_rank": null,
       "kenpom_rank": 334,
       "bpi_rank": 342,
@@ -3465,7 +3475,7 @@
       "team": "Canisius",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 347,
+      "avg_rank": 348,
       "net_rank": null,
       "kenpom_rank": 355,
       "bpi_rank": 354,
@@ -3475,9 +3485,9 @@
       "team": "Alabama State",
       "record": "3-5",
       "ap_rank": null,
-      "avg_rank": 348,
+      "avg_rank": 349,
       "net_rank": null,
-      "kenpom_rank": 292,
+      "kenpom_rank": 291,
       "bpi_rank": 362,
       "sos_rank": 364
     },
@@ -3485,37 +3495,17 @@
       "team": "USC Upstate",
       "record": "3-7",
       "ap_rank": null,
-      "avg_rank": 349,
-      "net_rank": null,
-      "kenpom_rank": 354,
-      "bpi_rank": 346,
-      "sos_rank": 347
-    },
-    {
-      "team": "Western Illinois",
-      "record": "2-7",
-      "ap_rank": null,
       "avg_rank": 350,
       "net_rank": null,
-      "kenpom_rank": 346,
-      "bpi_rank": 344,
-      "sos_rank": 356
-    },
-    {
-      "team": "Coppin State",
-      "record": "1-7",
-      "ap_rank": null,
-      "avg_rank": 351,
-      "net_rank": null,
-      "kenpom_rank": 347,
-      "bpi_rank": 351,
-      "sos_rank": 277
+      "kenpom_rank": 354,
+      "bpi_rank": 347,
+      "sos_rank": 347
     },
     {
       "team": "Texas Southern",
       "record": "1-7",
       "ap_rank": null,
-      "avg_rank": 352,
+      "avg_rank": 351,
       "net_rank": null,
       "kenpom_rank": 340,
       "bpi_rank": 352,
@@ -3525,11 +3515,21 @@
       "team": "Detroit Mercy",
       "record": "0-7",
       "ap_rank": null,
-      "avg_rank": 353,
+      "avg_rank": 352,
       "net_rank": null,
       "kenpom_rank": 348,
-      "bpi_rank": 350,
+      "bpi_rank": null,
       "sos_rank": 241
+    },
+    {
+      "team": "Western Illinois",
+      "record": "2-8",
+      "ap_rank": null,
+      "avg_rank": 353,
+      "net_rank": null,
+      "kenpom_rank": 347,
+      "bpi_rank": 345,
+      "sos_rank": 356
     },
     {
       "team": "Saint Peter's",
@@ -3538,7 +3538,7 @@
       "avg_rank": 354,
       "net_rank": null,
       "kenpom_rank": 351,
-      "bpi_rank": 340,
+      "bpi_rank": 338,
       "sos_rank": 332
     },
     {
@@ -3562,44 +3562,44 @@
       "sos_rank": 358
     },
     {
-      "team": "Rider",
-      "record": "2-7",
-      "ap_rank": null,
-      "avg_rank": 357,
-      "net_rank": null,
-      "kenpom_rank": 360,
-      "bpi_rank": 357,
-      "sos_rank": 280
-    },
-    {
       "team": "NJIT",
       "record": "1-9",
       "ap_rank": null,
-      "avg_rank": 358,
+      "avg_rank": 357,
       "net_rank": null,
       "kenpom_rank": 357,
       "bpi_rank": 355,
       "sos_rank": 255
     },
     {
-      "team": "Holy Cross",
-      "record": "1-7",
+      "team": "Rider",
+      "record": "2-8",
       "ap_rank": null,
-      "avg_rank": 359,
+      "avg_rank": 358,
       "net_rank": null,
-      "kenpom_rank": 359,
-      "bpi_rank": 356,
-      "sos_rank": 307
+      "kenpom_rank": 361,
+      "bpi_rank": 357,
+      "sos_rank": 280
     },
     {
       "team": "Morgan State",
       "record": "4-5",
       "ap_rank": null,
-      "avg_rank": 360,
+      "avg_rank": 359,
       "net_rank": null,
-      "kenpom_rank": 363,
+      "kenpom_rank": 362,
       "bpi_rank": 359,
       "sos_rank": 363
+    },
+    {
+      "team": "Holy Cross",
+      "record": "1-7",
+      "ap_rank": null,
+      "avg_rank": 360,
+      "net_rank": null,
+      "kenpom_rank": 359,
+      "bpi_rank": 356,
+      "sos_rank": 307
     },
     {
       "team": "Maryland-Eastern Shore",
@@ -3607,7 +3607,7 @@
       "ap_rank": null,
       "avg_rank": 361,
       "net_rank": null,
-      "kenpom_rank": 361,
+      "kenpom_rank": 360,
       "bpi_rank": 360,
       "sos_rank": 337
     },
@@ -3633,11 +3633,11 @@
     },
     {
       "team": "Florida A&M",
-      "record": "0-7",
+      "record": "0-8",
       "ap_rank": null,
       "avg_rank": 364,
       "net_rank": null,
-      "kenpom_rank": 362,
+      "kenpom_rank": 363,
       "bpi_rank": 364,
       "sos_rank": 336
     },
