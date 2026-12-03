@@ -1,366 +1,366 @@
 sos_rank,team_sos
 1,Kentucky
 2,Alabama
-3,Houston
-4,Arizona
-5,Florida
-6,Duke
-7,Tennessee
-8,Louisville
-9,Purdue
-10,Colorado State
-11,Auburn
-12,Arkansas
-13,North Carolina
+3,Arizona
+4,Houston
+5,Tennessee
+6,Florida
+7,Louisville
+8,Colorado State
+9,North Carolina
+10,Saint John's
+11,Duke
+12,Auburn
+13,Ohio State
 14,Providence
 15,Michigan State
-16,Saint John's
-17,Ohio State
+16,Illinois
+17,Purdue
 18,Memphis
-19,Illinois
+19,Washington State
 20,Gonzaga
-21,Boise State
+21,Kansas
 22,Baylor
-23,Washington State
-24,UCF
-25,Creighton
-26,LSU
-27,Missouri
-28,Kansas
-29,Oklahoma State
+23,Arkansas
+24,Creighton
+25,Boise State
+26,UCF
+27,Oklahoma State
+28,Connecticut
+29,Missouri
 30,Kansas State
-31,Connecticut
+31,LSU
 32,Texas Tech
-33,Colorado
+33,Michigan
 34,Iowa State
 35,BYU
-36,San Diego State
+36,Colorado
 37,Utah State
-38,Michigan
-39,Santa Clara
-40,Northwestern
-41,Texas
-42,North Carolina State
-43,Maryland
-44,Wisconsin
+38,Northwestern
+39,San Diego State
+40,Texas
+41,George Mason
+42,Santa Clara
+43,Wisconsin
+44,Maryland
 45,Nevada
-46,Iowa
-47,George Mason
-48,Oregon
-49,Xavier
-50,Saint Mary's College
-51,UCLA
-52,Mississippi State
-53,FAU
+46,North Carolina State
+47,Oregon
+48,Xavier
+49,Iowa
+50,UCLA
+51,Loyola-Chicago
+52,Marquette
+53,Saint Louis
 54,Ole Miss
-55,La Salle
-56,Loyola-Chicago
-57,Saint Louis
-58,West Virginia
-59,Virginia
-60,Fresno State
+55,West Virginia
+56,Virginia
+57,FAU
+58,Saint Mary's College
+59,Vanderbilt
+60,Nebraska
 61,USC
-62,California
-63,Nebraska
-64,Marquette
-65,Dayton
-66,Texas A&M
-67,Arizona State
-68,New Mexico
-69,Richmond
-70,Georgetown
-71,Cincinnati
-72,Texas State
-73,Vanderbilt
-74,Oklahoma
+62,Dayton
+63,California
+64,Mississippi State
+65,Texas A&M
+66,La Salle
+67,Fresno State
+68,Cincinnati
+69,New Mexico
+70,Richmond
+71,TCU
+72,Seton Hall
+73,Florida State
+74,Georgetown
 75,Villanova
-76,Florida State
-77,TCU
-78,SMU
-79,Syracuse
-80,Miami (FL)
-81,Washington
-82,Saint Bonaventure
-83,Stanford
+76,Arizona State
+77,Butler
+78,Oklahoma
+79,Washington
+80,Penn State
+81,Saint Bonaventure
+82,SMU
+83,DePaul
 84,Clemson
-85,Seton Hall
-86,Penn State
-87,DePaul
-88,Fordham
-89,Georgia
-90,VCU
-91,Butler
-92,North Texas
-93,UNLV
-94,South Florida
-95,Saint Joseph's
-96,Virginia Tech
-97,Wichita State
-98,Rutgers
-99,Pittsburgh
+85,Miami (FL)
+86,Syracuse
+87,Georgia
+88,VCU
+89,Stanford
+90,Texas State
+91,UNLV
+92,Wichita State
+93,Fordham
+94,Rutgers
+95,South Carolina
+96,North Texas
+97,South Florida
+98,UAB
+99,Notre Dame
 100,Grand Canyon
-101,George Washington
-102,Notre Dame
-103,South Carolina
-104,Oregon State
-105,Indiana
-106,UAB
-107,Temple
-108,Charlotte
-109,Minnesota
-110,San Francisco
-111,Northern Iowa
-112,Appalachian State
-113,Davidson
-114,Belmont
-115,Utah
-116,Duquesne
-117,Tulsa
+101,Indiana
+102,Pittsburgh
+103,Saint Joseph's
+104,Temple
+105,Oregon State
+106,Charlotte
+107,Virginia Tech
+108,Utah
+109,San Francisco
+110,George Washington
+111,Minnesota
+112,Hawaii
+113,Appalachian State
+114,Northern Iowa
+115,Duquesne
+116,Davidson
+117,Georgia Tech
 118,Loyola-Marymount
-119,Hawaii
-120,Toledo
+119,Tulsa
+120,Belmont
 121,San Jose State
-122,Georgia Tech
-123,Boston College
-124,Yale
-125,Wake Forest
-126,New Mexico State
-127,Penn
-128,Buffalo
+122,Toledo
+123,Wyoming
+124,Wake Forest
+125,Miami (OH)
+126,Boston College
+127,Buffalo
+128,UTEP
 129,Delaware
-130,Wyoming
-131,Miami (OH)
-132,Jacksonville State
-133,Princeton
-134,UTEP
-135,Oakland
-136,Stetson
-137,Missouri State
-138,Kent State
-139,Harvard
-140,Hofstra
-141,Drake
-142,Western Kentucky
-143,ULM
-144,Monmouth
-145,Towson
-146,Sam Houston State
-147,Central Michigan
+130,Yale
+131,Princeton
+132,New Mexico State
+133,Monmouth
+134,Stetson
+135,Hofstra
+136,Missouri State
+137,Penn
+138,Oakland
+139,Drake
+140,Harvard
+141,Jacksonville State
+142,Central Michigan
+143,Kent State
+144,Milwaukee
+145,ULM
+146,Towson
+147,Western Carolina
 148,Seattle University
-149,Milwaukee
-150,Southern Miss
-151,Tulane
-152,Rhode Island
-153,Western Carolina
-154,Air Force
-155,Pacific
-156,Akron
-157,Liberty
-158,Ohio
-159,UC Davis
-160,Bradley
-161,Louisiana
-162,Western Michigan
-163,Pepperdine
-164,San Diego
-165,Elon
-166,Marshall
-167,UIC
-168,Mercer
+149,Western Kentucky
+150,Sam Houston State
+151,Liberty
+152,UC Davis
+153,Tulane
+154,Southern Miss
+155,Rhode Island
+156,Marshall
+157,Pepperdine
+158,Illinois State
+159,Air Force
+160,Elon
+161,Akron
+162,Long Island
+163,Bradley
+164,Mercer
+165,Pacific
+166,Cal Poly
+167,Western Michigan
+168,Ohio
 169,Evansville
-170,Illinois State
-171,Coastal Carolina
+170,UIC
+171,Merrimack
 172,Valparaiso
-173,Long Island
-174,Cal Poly
-175,Northeastern
-176,Merrimack
-177,Incarnate Word
-178,Troy
-179,Rice
-180,UMass
-181,Eastern Michigan
-182,Wofford
-183,Utah Valley
-184,Middle Tennessee
-185,Southern Illinois
-186,UC Irvine
-187,Georgia Southern
-188,Charleston
-189,Austin Peay
-190,UNCW
-191,Indiana State
-192,Jacksonville
-193,Old Dominion
-194,East Carolina
-195,Kennesaw State
-196,Portland
-197,Louisiana Tech
-198,Siena
-199,LSU New Orleans
-200,Georgia State
-201,Bowling Green
-202,UC San Diego
-203,Bucknell
-204,North Carolina A&T
-205,Sacramento State
-206,Denver
-207,Texas A&M-Corpus Christi
-208,Hampton
-209,Cal State Fullerton
-210,Vermont
-211,Iona
-212,Long Beach State
-213,Tennessee Tech
-214,East Tennessee State
-215,James Madison
-216,Ball State
-217,UTSA
-218,Samford
-219,East Texas A&M
-220,Quinnipiac
-221,Drexel
-222,Eastern Kentucky
-223,Brown
-224,Dartmouth
-225,UTRGV
-226,Radford
-227,Bethune-Cookman
-228,Winthrop
-229,Chattanooga
-230,Nicholls
-231,UC Riverside
+173,Eastern Michigan
+174,Louisiana
+175,Rice
+176,Southern Illinois
+177,Wofford
+178,Utah Valley
+179,Incarnate Word
+180,San Diego
+181,UMass
+182,Georgia Southern
+183,Jacksonville
+184,Charleston
+185,Coastal Carolina
+186,UNCW
+187,Northeastern
+188,UC Irvine
+189,East Carolina
+190,Indiana State
+191,Vermont
+192,Austin Peay
+193,LSU New Orleans
+194,Siena
+195,Iona
+196,Tennessee Tech
+197,Middle Tennessee
+198,Louisiana Tech
+199,UC San Diego
+200,Texas A&M-Corpus Christi
+201,East Tennessee State
+202,Troy
+203,Portland
+204,Bowling Green
+205,North Carolina A&T
+206,Cal State Fullerton
+207,Sacramento State
+208,Georgia State
+209,Samford
+210,Hampton
+211,Ball State
+212,Eastern Kentucky
+213,Old Dominion
+214,Kennesaw State
+215,Long Beach State
+216,Radford
+217,James Madison
+218,UTRGV
+219,Winthrop
+220,Chattanooga
+221,Denver
+222,Drexel
+223,UNCG
+224,East Texas A&M
+225,Quinnipiac
+226,Bucknell
+227,Omaha
+228,Detroit
+229,UTSA
+230,North Alabama
+231,Brown
 232,Southeastern Louisiana
-233,FIU
-234,UNCG
-235,North Alabama
-236,Detroit
-237,Cornell
-238,Murray State
-239,Campbell
-240,Cleveland State
-241,Omaha
-242,Colgate
-243,UC Santa Barbara
-244,Marist
-245,William & Mary
-246,Cal State Northridge
-247,Oral Roberts
-248,Arkansas State
-249,Northwestern State
-250,McNeese
-251,Stephen F. Austin
-252,North Florida
-253,The Citadel
-254,Loyola-Maryland
-255,Wagner
-256,Weber State
-257,Furman
-258,Central Arkansas
-259,California Baptist
-260,Eastern Illinois
-261,Wright State
-262,Little Rock
-263,Coppin State
-264,Bryant
-265,Gardner-Webb
-266,Presbyterian College
-267,NJIT
-268,Sacred Heart
-269,Northern Arizona
-270,Fairfield
-271,Tennessee State
-272,Saint Thomas
-273,Mount Saint Mary's
-274,Robert Morris
-275,West Georgia
-276,Cal State Bakersfield
-277,North Dakota State
-278,Rider
-279,Northern Illinois
-280,Lehigh
-281,Maine
-282,UTA
-283,Youngstown State
-284,Columbia
-285,Southeast Missouri
-286,Montana State
-287,VMI
-288,Lamar
-289,Lipscomb
-290,South Alabama
-291,Purdue Fort Wayne
-292,American
-293,UNC Asheville
+233,UC Riverside
+234,Bethune-Cookman
+235,William & Mary
+236,Campbell
+237,Dartmouth
+238,FIU
+239,Nicholls
+240,Murray State
+241,Marist
+242,UC Santa Barbara
+243,The Citadel
+244,Oral Roberts
+245,Wagner
+246,Northwestern State
+247,North Florida
+248,Cornell
+249,Cleveland State
+250,Cal State Northridge
+251,Wright State
+252,Stephen F. Austin
+253,Colgate
+254,Furman
+255,NJIT
+256,Gardner-Webb
+257,Weber State
+258,Presbyterian College
+259,Sacred Heart
+260,McNeese
+261,Northern Arizona
+262,California Baptist
+263,Bryant
+264,Coppin State
+265,Little Rock
+266,Central Arkansas
+267,Saint Thomas
+268,Fairfield
+269,Arkansas State
+270,Loyola-Maryland
+271,Northern Illinois
+272,Eastern Illinois
+273,Rider
+274,Mount Saint Mary's
+275,Robert Morris
+276,North Dakota State
+277,Cal State Bakersfield
+278,West Georgia
+279,Youngstown State
+280,Tennessee State
+281,VMI
+282,UMass-Lowell
+283,Maine
+284,UNC Asheville
+285,Montana State
+286,UMBC
+287,South Dakota
+288,Lipscomb
+289,Green Bay
+290,Purdue Fort Wayne
+291,Lamar
+292,Utah Tech
+293,Queens
 294,Morehead State
-295,Utah Tech
-296,Queens
-297,Southern Utah
-298,UMBC
-299,Lafayette
-300,UMass-Lowell
-301,Abilene Christian
-302,Southern
-303,Northern Kentucky
-304,South Dakota
-305,Green Bay
-306,FGCU
-307,Grambling State
-308,Chicago State
-309,Holy Cross
-310,Idaho State
-311,South Dakota State
-312,Mississippi Valley State
-313,Portland State
-314,Tarleton State
-315,Prairie View A&M
-316,Charleston Southern
-317,Alcorn State
-318,Army
-319,High Point
-320,Bellarmine
-321,Arkansas-Pine Bluff
-322,North Dakota
-323,Boston University
-324,Northern Colorado
-325,Albany
-326,Fairleigh Dickinson
-327,West Florida
-328,Niagara
-329,Maryland Eastern Shore
-330,Canisius
-331,Longwood
-332,Manhattan
-333,IU Indianapolis
-334,Stonehill
-335,Texas Southern
-336,Jackson State
-337,Eastern Washington
-338,Saint Peter's
-339,New Hampshire
-340,Stony Brook
-341,Montana
-342,Florida A&M
-343,Idaho
-344,Central Connecticut
-345,Norfolk State
-346,UMKC
+295,Southern Utah
+296,UTA
+297,Northern Kentucky
+298,Lehigh
+299,Columbia
+300,North Dakota
+301,Charleston Southern
+302,Chicago State
+303,Abilene Christian
+304,South Dakota State
+305,Southeast Missouri
+306,Lafayette
+307,Southern
+308,High Point
+309,American
+310,FGCU
+311,South Alabama
+312,Idaho State
+313,Prairie View A&M
+314,Mississippi Valley State
+315,Portland State
+316,Manhattan
+317,Arkansas-Pine Bluff
+318,Alcorn State
+319,Bellarmine
+320,Northern Colorado
+321,Holy Cross
+322,Grambling State
+323,Canisius
+324,Maryland Eastern Shore
+325,Tarleton State
+326,IU Indianapolis
+327,Niagara
+328,Albany
+329,Army
+330,Longwood
+331,Saint Peter's
+332,West Florida
+333,Eastern Washington
+334,Fairleigh Dickinson
+335,Stonehill
+336,Stony Brook
+337,Boston University
+338,Texas Southern
+339,Florida A&M
+340,Montana
+341,Jackson State
+342,Idaho
+343,South Carolina Upstate
+344,UMKC
+345,New Hampshire
+346,Norfolk State
 347,Le Moyne
-348,North Carolina Central
-349,Navy
-350,SIUE
-351,Lindenwood
-352,Tennessee-Martin
-353,Mercyhurst
-354,South Carolina Upstate
-355,Western Illinois
+348,Central Connecticut
+349,North Carolina Central
+350,Mercyhurst
+351,Tennessee-Martin
+352,Navy
+353,Lindenwood
+354,SIUE
+355,Binghamton
 356,Houston Christian
-357,Southern Indiana
-358,South Carolina State
-359,New Haven
-360,Binghamton
+357,New Haven
+358,Southern Indiana
+359,South Carolina State
+360,Western Illinois
 361,Delaware State
-362,Morgan State
-363,Howard
+362,Howard
+363,Morgan State
 364,Alabama State
 365,Alabama A&M
