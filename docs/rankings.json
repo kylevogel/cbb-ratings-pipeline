@@ -1,5 +1,5 @@
 {
-  "updated": "Updated: 12/04/2026 at 12:37 pm EST",
+  "updated": "Updated: 12/04/2026 at 07:27 pm EST",
   "teams": [
     {
       "team": "Houston",
@@ -2132,24 +2132,24 @@
       "sos_rank": 201
     },
     {
-      "team": "Cal Poly",
-      "record": "3-4",
-      "ap_rank": null,
-      "avg_rank": 214,
-      "net_rank": null,
-      "kenpom_rank": 191,
-      "bpi_rank": 234,
-      "sos_rank": 176
-    },
-    {
       "team": "Tarleton State",
       "record": "6-3",
       "ap_rank": null,
-      "avg_rank": 215,
+      "avg_rank": 214,
       "net_rank": null,
       "kenpom_rank": 211,
       "bpi_rank": 245,
       "sos_rank": 334
+    },
+    {
+      "team": "Cal Poly",
+      "record": "3-4",
+      "ap_rank": null,
+      "avg_rank": 215,
+      "net_rank": null,
+      "kenpom_rank": 191,
+      "bpi_rank": 234,
+      "sos_rank": 176
     },
     {
       "team": "Northern Iowa",
@@ -2252,24 +2252,24 @@
       "sos_rank": 167
     },
     {
-      "team": "Queens",
-      "record": "4-5",
-      "ap_rank": null,
-      "avg_rank": 226,
-      "net_rank": null,
-      "kenpom_rank": 198,
-      "bpi_rank": 214,
-      "sos_rank": 300
-    },
-    {
       "team": "Purdue Fort Wayne",
       "record": "6-3",
       "ap_rank": null,
-      "avg_rank": 227,
+      "avg_rank": 226,
       "net_rank": null,
       "kenpom_rank": 273,
       "bpi_rank": 244,
       "sos_rank": 292
+    },
+    {
+      "team": "Queens",
+      "record": "4-5",
+      "ap_rank": null,
+      "avg_rank": 227,
+      "net_rank": null,
+      "kenpom_rank": 198,
+      "bpi_rank": 214,
+      "sos_rank": 300
     },
     {
       "team": "South Alabama",
@@ -2442,24 +2442,24 @@
       "sos_rank": 204
     },
     {
-      "team": "Harvard",
-      "record": "3-7",
-      "ap_rank": null,
-      "avg_rank": 245,
-      "net_rank": null,
-      "kenpom_rank": 232,
-      "bpi_rank": 236,
-      "sos_rank": 139
-    },
-    {
       "team": "Evansville",
       "record": "4-4",
       "ap_rank": null,
-      "avg_rank": 246,
+      "avg_rank": 245,
       "net_rank": null,
       "kenpom_rank": 247,
       "bpi_rank": 294,
       "sos_rank": 177
+    },
+    {
+      "team": "Harvard",
+      "record": "3-7",
+      "ap_rank": null,
+      "avg_rank": 246,
+      "net_rank": null,
+      "kenpom_rank": 232,
+      "bpi_rank": 236,
+      "sos_rank": 139
     },
     {
       "team": "Presbyterian",
@@ -3292,10 +3292,20 @@
       "sos_rank": 265
     },
     {
+      "team": "Prairie View A&M",
+      "record": "3-6",
+      "ap_rank": null,
+      "avg_rank": 330,
+      "net_rank": null,
+      "kenpom_rank": 318,
+      "bpi_rank": 345,
+      "sos_rank": 310
+    },
+    {
       "team": "West Florida",
       "record": "3-7",
       "ap_rank": null,
-      "avg_rank": 330,
+      "avg_rank": 331,
       "net_rank": null,
       "kenpom_rank": 331,
       "bpi_rank": 323,
@@ -3305,7 +3315,7 @@
       "team": "Jackson State",
       "record": "2-6",
       "ap_rank": null,
-      "avg_rank": 331,
+      "avg_rank": 332,
       "net_rank": null,
       "kenpom_rank": 313,
       "bpi_rank": 335,
@@ -3315,7 +3325,7 @@
       "team": "Mount St. Mary's",
       "record": "2-5",
       "ap_rank": null,
-      "avg_rank": 332,
+      "avg_rank": 333,
       "net_rank": null,
       "kenpom_rank": 339,
       "bpi_rank": 336,
@@ -3325,7 +3335,7 @@
       "team": "Hampton",
       "record": "1-7",
       "ap_rank": null,
-      "avg_rank": 333,
+      "avg_rank": 334,
       "net_rank": null,
       "kenpom_rank": 327,
       "bpi_rank": 331,
@@ -3335,7 +3345,7 @@
       "team": "Stonehill",
       "record": "3-6",
       "ap_rank": null,
-      "avg_rank": 334,
+      "avg_rank": 335,
       "net_rank": null,
       "kenpom_rank": 329,
       "bpi_rank": 339,
@@ -3345,7 +3355,7 @@
       "team": "Chicago State",
       "record": "3-8",
       "ap_rank": null,
-      "avg_rank": 335,
+      "avg_rank": 336,
       "net_rank": null,
       "kenpom_rank": 319,
       "bpi_rank": 340,
@@ -3355,21 +3365,11 @@
       "team": "North Carolina Central",
       "record": "3-6",
       "ap_rank": null,
-      "avg_rank": 336,
+      "avg_rank": 337,
       "net_rank": null,
       "kenpom_rank": 351,
       "bpi_rank": 302,
       "sos_rank": 348
-    },
-    {
-      "team": "Prairie View A&M",
-      "record": "2-6",
-      "ap_rank": null,
-      "avg_rank": 337,
-      "net_rank": null,
-      "kenpom_rank": 318,
-      "bpi_rank": 345,
-      "sos_rank": 310
     },
     {
       "team": "ULM",
