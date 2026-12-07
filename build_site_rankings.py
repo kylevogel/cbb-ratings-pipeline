@@ -77,6 +77,16 @@ def load_and_standardize_data():
         data["sos"] = sos_df[["team", "sos_rank"]].drop_duplicates(subset=["team"])
         print(f"Loaded {len(data['sos'])} SOS rankings")
 
+    wab_path = "data_raw/wab_rankings.csv"
+    if os.path.exists(wab_path):
+        wab_df = pd.read_csv(wab_path)
+        if not wab_df.empty:
+            # Torvik names follow KenPom's style, so use the KenPom alias column
+            wab_df = standardize_team_names(wab_df, "team_wab", "kenpom")
+            report_unmatched(wab_df, "team_wab", "wab")
+            data["wab"] = wab_df[["team", "wab_rank", "wab"]].drop_duplicates(subset=["team"])
+            print(f"Loaded {len(data['wab'])} WAB rankings")
+
     return data
 
 
@@ -190,6 +200,13 @@ def build_master_rankings(data):
     else:
         master["sos_rank"] = None
 
+    if "wab" in data:
+        master = master.merge(data["wab"], on="team", how="left")
+    else:
+        master["wab_rank"] = None
+        master["wab"] = None
+
+    # WAB is shown on the dashboard but is not part of the KV score.
     master["avg_value"] = calc_kv_score(master)   # higher = better
 
     has_ranking = master["net_rank"].notna() | master["kenpom_rank"].notna() | master["bpi_rank"].notna()
@@ -250,6 +267,8 @@ def create_dashboard_json(master_df):
                 "kenpom_rank": int(row["kenpom_rank"]) if pd.notna(row["kenpom_rank"]) else None,
                 "bpi_rank": int(row["bpi_rank"]) if pd.notna(row["bpi_rank"]) else None,
                 "sos_rank": int(row["sos_rank"]) if pd.notna(row["sos_rank"]) else None,
+                "wab_rank": int(row["wab_rank"]) if pd.notna(row["wab_rank"]) else None,
+                "wab": round(float(row["wab"]), 2) if pd.notna(row["wab"]) else None,
             }
         )
 

@@ -102,9 +102,11 @@
                 <a href="https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-net-rankings" target="_blank" rel="noopener">NET (NCAA)</a>·
                 <a href="https://kenpom.com/" target="_blank" rel="noopener">KenPom</a>·
                 <a href="https://www.espn.com/mens-college-basketball/bpi" target="_blank" rel="noopener">ESPN BPI</a>·
-                <a id="sos-link" href="https://www.warrennolan.com/basketball/" target="_blank" rel="noopener">SOS (Warren Nolan)</a>
+                <a id="sos-link" href="https://www.warrennolan.com/basketball/" target="_blank" rel="noopener">SOS (Warren Nolan)</a>·
+                <a href="https://barttorvik.com/" target="_blank" rel="noopener">WAB (Bart Torvik)</a>
             </p>
             <p class="kv-note">KV Rank blends KenPom and BPI with record adjusted for strength of schedule (record counts more as the season goes on); NET is added once it's released. AP is not used.</p>
+            <p class="kv-note">WAB (wins above bubble) is shown for reference and is not part of KV Rank. It counts a team's wins against what an average bubble team would be expected to win against the same schedule. This is Bart Torvik's version, which can differ slightly from the NCAA's.</p>
             <p class="credit">Created by <a href="https://www.linkedin.com/in/kylevogel3" target="_blank" rel="noopener">Kyle Vogel</a></p>
         </header>
 
@@ -121,13 +123,14 @@
                         <th data-sort="avg_rank">KV Rank</th>
                         <th data-sort="ap_rank">AP</th>
                         <th data-sort="net_rank">NET</th>
+                        <th data-sort="wab_rank" title="Wins Above Bubble (Torvik): rank by wins vs. what an average bubble team would have against the same schedule">WAB</th>
                         <th data-sort="kenpom_rank">KenPom</th>
                         <th data-sort="bpi_rank">BPI</th>
                         <th data-sort="sos_rank">SOS</th>
                     </tr>
                 </thead>
                 <tbody id="rankings-body">
-                    <tr><td colspan="8" style="text-align: center; padding: 40px;">Loading rankings data...</td></tr>
+                    <tr><td colspan="9" style="text-align: center; padding: 40px;">Loading rankings data...</td></tr>
                 </tbody>
             </table>
         </div>
@@ -168,13 +171,17 @@
                 if (netTh && !teamsData.some(t => t.net_rank)) {
                     netTh.innerHTML = 'NET <span style="font-size:0.65rem;opacity:0.8;white-space:nowrap;">(Starts Mid-Dec)</span>';
                 }
+                const wabTh = document.querySelector('th[data-sort="wab_rank"]');
+                if (wabTh && !teamsData.some(t => t.wab_rank)) {
+                    wabTh.innerHTML = 'WAB <span style="font-size:0.65rem;opacity:0.8;white-space:nowrap;">(Coming Soon)</span>';
+                }
                 document.getElementById('update-time').textContent = data.updated;
                 renderTable();
                 updateStats();
             } catch (error) {
                 console.error('Error loading data:', error);
                 document.getElementById('rankings-body').innerHTML =
-                    '<tr><td colspan="8" style="text-align: center; padding: 40px; color: #ff6b6b;">Error loading data. Please refresh.</td></tr>';
+                    '<tr><td colspan="9" style="text-align: center; padding: 40px; color: #ff6b6b;">Error loading data. Please refresh.</td></tr>';
             }
         }
 
@@ -235,7 +242,7 @@
             const tbody = document.getElementById('rankings-body');
 
             if (filtered.length === 0) {
-                tbody.innerHTML = '<tr><td colspan="8" style="text-align: center; padding: 40px;">No teams found</td></tr>';
+                tbody.innerHTML = '<tr><td colspan="9" style="text-align: center; padding: 40px;">No teams found</td></tr>';
                 return;
             }
 
@@ -250,6 +257,7 @@
                         <td class="rank-cell avg-rank">${team.avg_rank || '<span class="empty">-</span>'}</td>
                         <td class="rank-cell ap-rank">${team.ap_rank || '<span class="empty">-</span>'}</td>
                         <td class="rank-cell">${team.net_rank || '<span class="empty">-</span>'}</td>
+                        <td class="rank-cell">${team.wab_rank || '<span class="empty">-</span>'}</td>
                         <td class="rank-cell">${team.kenpom_rank || '<span class="empty">-</span>'}</td>
                         <td class="rank-cell">${team.bpi_rank || '<span class="empty">-</span>'}</td>
                         <td class="rank-cell">${team.sos_rank || '<span class="empty">-</span>'}</td>
