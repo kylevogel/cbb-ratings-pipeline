@@ -4,6 +4,8 @@ Creates the final dashboard data file.
 Outputs:
   - data_processed/site_rankings.csv
   - docs/rankings.json
+  - docs/history/YYYY-MM-DD.json (one snapshot per day, last build of the day wins)
+  - docs/history/index.json (list of available snapshot dates)
 
 NOTE: docs/index.html is NOT written by this script.
 Edit docs/index.html directly — it will not be overwritten on pipeline runs.
@@ -15,6 +17,7 @@ import os
 import re
 from statistics import NormalDist
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from clean_team_alias import standardize_team_names, load_team_alias
 
 
@@ -276,6 +279,50 @@ def create_dashboard_json(master_df):
     return {"updated": updated_str, "teams": records}
 
 
+HISTORY_DIR = os.path.join("docs", "history")
+# Columns stored per team in a daily snapshot (rows are arrays in this order).
+SNAPSHOT_COLS = ["team", "record", "avg_rank", "kenpom_rank", "bpi_rank",
+                 "net_rank", "wab_rank", "wab", "sos_rank", "ap_rank"]
+
+
+def write_daily_snapshot(dashboard_json, now_utc=None):
+    """
+    Save today's rankings to docs/history/YYYY-MM-DD.json and refresh
+    docs/history/index.json. The pipeline runs hourly, so the file for a day is
+    overwritten until the day ends; the last build of the day is what is kept.
+    Days are US Eastern. Rows are arrays (see "cols") to keep files small.
+    """
+    teams = dashboard_json.get("teams", [])
+    if not teams:
+        print("No teams - skipping daily snapshot")
+        return None
+
+    now_utc = now_utc or datetime.now(timezone.utc)
+    day = now_utc.astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+
+    snapshot = {
+        "date": day,
+        "updated": dashboard_json.get("updated", ""),
+        "cols": SNAPSHOT_COLS,
+        "rows": [[t.get(c) for c in SNAPSHOT_COLS] for t in teams],
+    }
+
+    os.makedirs(HISTORY_DIR, exist_ok=True)
+    path = os.path.join(HISTORY_DIR, f"{day}.json")
+    with open(path, "w") as f:
+        json.dump(snapshot, f, separators=(",", ":"))
+
+    dates = sorted(
+        fn[:-5] for fn in os.listdir(HISTORY_DIR)
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", fn)
+    )
+    with open(os.path.join(HISTORY_DIR, "index.json"), "w") as f:
+        json.dump({"dates": dates, "cols": SNAPSHOT_COLS}, f, separators=(",", ":"))
+
+    print(f"Saved {path} ({len(teams)} teams, {len(dates)} snapshot day(s))")
+    return path
+
+
 def main():
     print("Building site rankings...")
 
@@ -297,6 +344,8 @@ def main():
     with open("docs/rankings.json", "w") as f:
         json.dump(dashboard_json, f, indent=2)
     print("Saved docs/rankings.json")
+
+    write_daily_snapshot(dashboard_json)
 
     # FIX: index.html is no longer written here.
     # Edit docs/index.html directly — it is the source of truth and

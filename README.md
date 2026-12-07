@@ -42,6 +42,7 @@ In college basketball, there are so many different rankings and metrics these da
 ### Dashboard
 - `docs/index.html` - Static dashboard page for GitHub Pages
 - `docs/rankings.json` - JSON data powering the dashboard
+- `docs/history/YYYY-MM-DD.json` - One snapshot per day (US Eastern) of every team's rank in each metric, KV Rank and record. The hourly build overwrites the current day, so the last build of the day is kept. `docs/history/index.json` lists the available dates. History starts 2026-12-07.
 
 ## How the KV Rank works
 
