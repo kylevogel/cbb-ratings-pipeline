@@ -17,6 +17,7 @@ This pipeline updates data in three stages:
    - ESPN BPI
    - AP Poll
    - Strength of Schedule
+   - Wins Above Bubble (WAB), from Bart Torvik
    - Team records
 
 2. Standardizes team names across sources
@@ -24,7 +25,7 @@ This pipeline updates data in three stages:
 
 3. Produces outputs for the dashboard
    - A master rankings table with all metrics merged by team
-   - A sortable dashboard that includes Record, AP, NET, KenPom, BPI, SoS, and the KV Rank
+   - A sortable dashboard that includes Record, AP, NET, WAB, KenPom, BPI, SoS, and the KV Rank
 
 ## Why it exists
 
@@ -77,7 +78,8 @@ python update_all.py
 - `update_bpi_rank.py` - Pulls ESPN BPI rankings
 - `update_ap_rank.py` - Pulls AP Poll rankings
 - `update_sos_rank.py` - Pulls Strength of Schedule rankings
-- `update_records.py` - Pulls team records
+- `update_wab_rank.py` - Pulls WAB rankings from Bart Torvik's team results CSV (shown on the dashboard, not part of KV Rank)
+- Team records come from the KenPom scrape (`data_raw/kenpom_rankings.csv`)
 
 ### Build and publish
 - `build_site_rankings.py` - Merges all data sources, standardizes team names, and outputs dashboard files
