@@ -45,6 +45,7 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add --force docs/index.html
           git add --force docs/rankings.json
+          git add --force docs/history/
           git add --force data_raw/
           git add --force data_processed/
           git status
