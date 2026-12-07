@@ -28,6 +28,21 @@ from update_kenpom_rank import normalise_kenpom_name
 OUTPUT_PATH = "data_raw/wab_rankings.csv"
 MIN_TEAMS = 300  # a real D1 table has ~360 rows; anything much smaller is a bad fetch
 
+# Torvik spellings that neither KenPom's normaliser nor team_alias.csv knows. Maps to canonical names.
+_TORVIK_EXTRA = {
+    "Cal St. Northridge": "Cal State Northridge",
+    "McNeese St.": "McNeese",
+    "New Orleans": "LSU New Orleans",
+    "Southeast Missouri St.": "Southeast Missouri State",
+    "UMKC": "Kansas City",
+}
+
+
+def normalise_torvik_name(raw):
+    name = normalise_kenpom_name(raw)
+    return _TORVIK_EXTRA.get(name, name)
+
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -62,15 +77,19 @@ def fetch_csv_text(url):
         print(f"  requests failed ({e}); trying headless Chrome")
 
     try:
-        from bs4 import BeautifulSoup
-        from browser_fetch import get_html
+        import time
+        from browser_fetch import _get_driver
 
-        html = get_html(url, wait_s=6.0)
-        text = BeautifulSoup(html, "html.parser").get_text("\n")
-        text = text.strip()
-        if _looks_like_csv(text):
-            return text
-        print("  headless Chrome did not return CSV text (browser check page?)")
+        driver = _get_driver()
+        driver.get(url)
+        body = ""
+        # A browser-check page usually clears itself after a few seconds; wait up to ~60s for the CSV text.
+        for _ in range(15):
+            time.sleep(4)
+            body = driver.execute_script("return document.body ? document.body.innerText : ''") or ""
+            if _looks_like_csv(body):
+                return body.strip()
+        print(f"  headless Chrome still not CSV after 60s. title={driver.title!r} body starts: {body[:160]!r}")
     except Exception as e:
         print(f"  headless Chrome failed: {e}")
     return None
@@ -88,7 +107,7 @@ def parse_torvik_csv(text):
         return None
 
     out = pd.DataFrame({
-        "team_wab": df[team_col].astype(str).apply(normalise_kenpom_name),
+        "team_wab": df[team_col].astype(str).apply(normalise_torvik_name),
         "wab": pd.to_numeric(df[wab_col], errors="coerce"),
     })
 
