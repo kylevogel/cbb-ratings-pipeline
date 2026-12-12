@@ -16,18 +16,18 @@ bpi_rank,team_bpi
 15,St. John's Red Storm
 16,Nebraska Cornhuskers
 17,Michigan State Spartans
-18,Tennessee Volunteers
-19,Auburn Tigers
-20,West Virginia Mountaineers
-21,Virginia Cavaliers
-22,Indiana Hoosiers
-23,Utah State Aggies
-24,Gonzaga Bulldogs
-25,Ole Miss Rebels
-26,BYU Cougars
-27,Louisville Cardinals
-28,Texas A&M Aggies
-29,Oklahoma State Cowboys
+18,Auburn Tigers
+19,West Virginia Mountaineers
+20,Virginia Cavaliers
+21,Gonzaga Bulldogs
+22,Utah State Aggies
+23,Indiana Hoosiers
+24,Ole Miss Rebels
+25,BYU Cougars
+26,Louisville Cardinals
+27,Texas A&M Aggies
+28,Oklahoma State Cowboys
+29,Tennessee Volunteers
 30,USC Trojans
 31,Cincinnati Bearcats
 32,Baylor Bears
@@ -35,41 +35,41 @@ bpi_rank,team_bpi
 34,Alabama Crimson Tide
 35,TCU Horned Frogs
 36,Arkansas Razorbacks
-37,Ohio State Buckeyes
-38,Creighton Bluejays
-39,Michigan Wolverines
-40,NC State Wolfpack
-41,Missouri Tigers
-42,VCU Rams
-43,Kentucky Wildcats
-44,North Carolina Tar Heels
-45,Xavier Musketeers
-46,Purdue Boilermakers
-47,Grand Canyon Lopes
+37,NC State Wolfpack
+38,Ohio State Buckeyes
+39,Creighton Bluejays
+40,Michigan Wolverines
+41,Purdue Boilermakers
+42,Missouri Tigers
+43,VCU Rams
+44,Kentucky Wildcats
+45,North Carolina Tar Heels
+46,Grand Canyon Lopes
+47,Xavier Musketeers
 48,Saint Louis Billikens
-49,High Point Panthers
-50,LSU Tigers
-51,Georgia Bulldogs
-52,Minnesota Golden Gophers
-53,Mississippi State Bulldogs
-54,Pittsburgh Panthers
-55,San Diego State Aztecs
+49,San Diego State Aztecs
+50,High Point Panthers
+51,LSU Tigers
+52,Georgia Bulldogs
+53,Minnesota Golden Gophers
+54,Mississippi State Bulldogs
+55,Pittsburgh Panthers
 56,Virginia Tech Hokies
 57,Villanova Wildcats
 58,Florida State Seminoles
-59,Wichita State Shockers
-60,Providence Friars
-61,Seton Hall Pirates
-62,Wisconsin Badgers
-63,Saint Mary's Gaels
-64,SMU Mustangs
-65,Wake Forest Demon Deacons
-66,Rutgers Scarlet Knights
+59,Providence Friars
+60,Seton Hall Pirates
+61,Wisconsin Badgers
+62,Saint Mary's Gaels
+63,SMU Mustangs
+64,Wake Forest Demon Deacons
+65,Rutgers Scarlet Knights
+66,DePaul Blue Demons
 67,Notre Dame Fighting Irish
-68,Memphis Tigers
-69,DePaul Blue Demons
+68,Wichita State Shockers
+69,Oklahoma Sooners
 70,Maryland Terrapins
-71,Oklahoma Sooners
+71,Memphis Tigers
 72,Oregon Ducks
 73,Syracuse Orange
 74,New Mexico Lobos
@@ -82,13 +82,13 @@ bpi_rank,team_bpi
 81,UCF Knights
 82,Boise State Broncos
 83,Butler Bulldogs
-84,Murray State Racers
-85,Stanford Cardinal
-86,Santa Clara Broncos
-87,Wyoming Cowboys
-88,Washington Huskies
-89,Oregon State Beavers
-90,Tulsa Golden Hurricane
+84,Oregon State Beavers
+85,Murray State Racers
+86,Stanford Cardinal
+87,Santa Clara Broncos
+88,Wyoming Cowboys
+89,Tulsa Golden Hurricane
+90,Washington Huskies
 91,George Washington Revolutionaries
 92,George Mason Patriots
 93,Georgetown Hoyas
@@ -97,99 +97,99 @@ bpi_rank,team_bpi
 96,Davidson Wildcats
 97,UC Santa Barbara Gauchos
 98,California Golden Bears
-99,Penn State Nittany Lions
-100,Illinois State Redbirds
+99,Illinois State Redbirds
+100,Penn State Nittany Lions
 101,Colorado State Rams
 102,UNLV Rebels
 103,Seattle U Redhawks
 104,Dayton Flyers
-105,Montana State Bobcats
-106,Wright State Raiders
+105,Wright State Raiders
+106,Montana State Bobcats
 107,North Texas Mean Green
-108,UC Irvine Anteaters
-109,Akron Zips
-110,UIC Flames
-111,Northwestern Wildcats
-112,Kansas State Wildcats
-113,Charlotte 49ers
-114,James Madison Dukes
-115,Richmond Spiders
-116,UNC Wilmington Seahawks
-117,Saint Joseph's Hawks
-118,Furman Paladins
+108,Kansas State Wildcats
+109,UC Irvine Anteaters
+110,Akron Zips
+111,UIC Flames
+112,Liberty Flames
+113,Northwestern Wildcats
+114,Charlotte 49ers
+115,James Madison Dukes
+116,Richmond Spiders
+117,UNC Wilmington Seahawks
+118,Saint Joseph's Hawks
 119,Miami (OH) RedHawks
-120,Stephen F. Austin Lumberjacks
-121,Charleston Cougars
-122,Liberty Flames
-123,McNeese Cowboys
-124,Rhode Island Rams
+120,Furman Paladins
+121,Stephen F. Austin Lumberjacks
+122,Charleston Cougars
+123,Rhode Island Rams
+124,McNeese Cowboys
 125,Western Kentucky Hilltoppers
 126,St. Bonaventure Bonnies
-127,Loyola Chicago Ramblers
-128,Fordham Rams
+127,Fordham Rams
+128,Loyola Chicago Ramblers
 129,Tennessee Tech Golden Eagles
 130,Utah Utes
 131,Temple Owls
 132,Kennesaw State Owls
-133,App State Mountaineers
-134,Kent State Golden Flashes
+133,Drake Bulldogs
+134,App State Mountaineers
 135,Western Michigan Broncos
-136,Drake Bulldogs
+136,Kent State Golden Flashes
 137,Sam Houston Bearkats
-138,Central Arkansas Bears
-139,Valparaiso Beacons
+138,Valparaiso Beacons
+139,Central Arkansas Bears
 140,St. Thomas Tommies
 141,Colgate Raiders
 142,Loyola Marymount Lions
-143,Pepperdine Waves
+143,Princeton Tigers
 144,Portland State Vikings
-145,Princeton Tigers
+145,Pepperdine Waves
 146,Utah Valley Wolverines
 147,Pennsylvania Quakers
 148,Yale Bulldogs
-149,Columbia Lions
+149,San Diego Toreros
 150,Southern Illinois Salukis
 151,Western Carolina Catamounts
 152,San Francisco Dons
-153,Rice Owls
-154,San Diego Toreros
+153,Columbia Lions
+154,Rice Owls
 155,Marshall Thundering Herd
 156,Belmont Bruins
 157,Toledo Rockets
 158,Old Dominion Monarchs
-159,UT Martin Skyhawks
-160,Ohio Bobcats
+159,Ohio Bobcats
+160,UT Martin Skyhawks
 161,Georgia Tech Yellow Jackets
-162,Radford Highlanders
-163,Texas A&M-Corpus Christi Islanders
-164,Pacific Tigers
-165,Washington State Cougars
+162,Texas A&M-Corpus Christi Islanders
+163,Radford Highlanders
+164,Washington State Cougars
+165,Pacific Tigers
 166,Duquesne Dukes
-167,Delaware Blue Hens
-168,UTEP Miners
-169,Florida Atlantic Owls
+167,Tennessee State Tigers
+168,Delaware Blue Hens
+169,UTEP Miners
 170,Stony Brook Seawolves
-171,Tennessee State Tigers
+171,Florida Atlantic Owls
 172,Cornell Big Red
 173,Towson Tigers
 174,Arkansas State Red Wolves
 175,Chattanooga Mocs
-176,Lamar Cardinals
-177,UAB Blazers
-178,Cal State Fullerton Titans
-179,Samford Bulldogs
-180,Northern Illinois Huskies
-181,Massachusetts Minutemen
+176,UAB Blazers
+177,Cal State Fullerton Titans
+178,Samford Bulldogs
+179,Northern Illinois Huskies
+180,Massachusetts Minutemen
+181,Lamar Cardinals
 182,Hawai'i Rainbow Warriors
-183,San José State Spartans
-184,UMass Lowell River Hawks
+183,UMass Lowell River Hawks
+184,South Dakota State Jackrabbits
 185,Louisiana Tech Bulldogs
-186,South Dakota State Jackrabbits
+186,San José State Spartans
 187,East Tennessee State Buccaneers
 188,Indiana State Sycamores
 189,UC San Diego Tritons
-190,Oral Roberts Golden Eagles
-191,Eastern Michigan Eagles
+190,Eastern Michigan Eagles
+191,Oral Roberts Golden Eagles
 192,Siena Saints
 193,Bowling Green Falcons
 194,Middle Tennessee Blue Raiders
@@ -204,32 +204,32 @@ bpi_rank,team_bpi
 203,Georgia State Panthers
 204,Florida International Panthers
 205,Elon Phoenix
-206,Bethune-Cookman Wildcats
-207,Portland Pilots
-208,UC Riverside Highlanders
-209,Fresno State Bulldogs
-210,UT Rio Grande Valley Vaqueros
+206,Denver Pioneers
+207,Bethune-Cookman Wildcats
+208,Portland Pilots
+209,UC Riverside Highlanders
+210,Fresno State Bulldogs
 211,Troy Trojans
-212,Buffalo Bulls
-213,Denver Pioneers
-214,Campbell Fighting Camels
+212,UT Rio Grande Valley Vaqueros
+213,Campbell Fighting Camels
+214,Buffalo Bulls
 215,Longwood Lancers
-216,East Carolina Pirates
-217,Monmouth Hawks
+216,Monmouth Hawks
+217,East Carolina Pirates
 218,Merrimack Warriors
 219,Mercer Bears
 220,Idaho Vandals
-221,Tulane Green Wave
-222,Northern Iowa Panthers
+221,Northern Iowa Panthers
+222,Tulane Green Wave
 223,UT Arlington Mavericks
-224,Green Bay Phoenix
-225,Eastern Washington Eagles
-226,South Alabama Jaguars
-227,Drexel Dragons
+224,Eastern Washington Eagles
+225,Green Bay Phoenix
+226,Drexel Dragons
+227,South Alabama Jaguars
 228,Cal Poly Mustangs
 229,Vermont Catamounts
-230,Boston University Terriers
-231,Harvard Crimson
+230,Harvard Crimson
+231,Boston University Terriers
 232,William & Mary Tribe
 233,Northeastern Huskies
 234,Montana Grizzlies
@@ -237,8 +237,8 @@ bpi_rank,team_bpi
 236,Utah Tech Trailblazers
 237,Houston Christian Huskies
 238,Milwaukee Panthers
-239,Presbyterian Blue Hose
-240,Lipscomb Bisons
+239,Lipscomb Bisons
+240,Presbyterian Blue Hose
 241,Jacksonville State Gamecocks
 242,Bradley Braves
 243,Ball State Cardinals
@@ -247,30 +247,30 @@ bpi_rank,team_bpi
 246,Louisiana Ragin' Cajuns
 247,Long Beach State Beach
 248,Southern Miss Golden Eagles
-249,UNC Asheville Bulldogs
-250,Tarleton State Texans
+249,Tarleton State Texans
+250,UNC Asheville Bulldogs
 251,Lindenwood Lions
 252,Cal State Bakersfield Roadrunners
 253,Iona Gaels
-254,UNC Greensboro Spartans
-255,UC Davis Aggies
-256,Wofford Terriers
-257,Sacramento State Hornets
+254,UC Davis Aggies
+255,Evansville Purple Aces
+256,Sacramento State Hornets
+257,Kansas City Roos
 258,Northern Colorado Bears
-259,Kansas City Roos
-260,Evansville Purple Aces
-261,Northern Kentucky Norse
+259,Wofford Terriers
+260,North Dakota State Bison
+261,Southern Utah Thunderbirds
 262,Austin Peay Governors
-263,North Dakota State Bison
-264,Southern Utah Thunderbirds
-265,South Dakota Coyotes
-266,Dartmouth Big Green
-267,Little Rock Trojans
-268,Grambling Tigers
-269,Georgia Southern Eagles
-270,Central Michigan Chippewas
-271,Purdue Fort Wayne Mastodons
-272,California Baptist Lancers
+263,South Dakota Coyotes
+264,Dartmouth Big Green
+265,Grambling Tigers
+266,Little Rock Trojans
+267,Northern Kentucky Norse
+268,Georgia Southern Eagles
+269,Central Michigan Chippewas
+270,UNC Greensboro Spartans
+271,California Baptist Lancers
+272,Purdue Fort Wayne Mastodons
 273,Charleston Southern Buccaneers
 274,Winthrop Eagles
 275,Northwestern State Demons
@@ -278,42 +278,42 @@ bpi_rank,team_bpi
 277,Abilene Christian Wildcats
 278,Coastal Carolina Chanticleers
 279,Jacksonville Dolphins
-280,Robert Morris Colonials
-281,Bellarmine Knights
+280,Bellarmine Knights
+281,Robert Morris Colonials
 282,SIU Edwardsville Cougars
-283,Eastern Kentucky Colonels
-284,North Carolina A&T Aggies
+283,North Carolina A&T Aggies
+284,Eastern Kentucky Colonels
 285,Stetson Hatters
 286,Quinnipiac Bobcats
-287,Idaho State Bengals
-288,Marist Red Foxes
+287,Marist Red Foxes
+288,Idaho State Bengals
 289,The Citadel Bulldogs
 290,Fairleigh Dickinson Knights
 291,Lafayette Leopards
 292,North Dakota Fighting Hawks
-293,Northern Arizona Lumberjacks
-294,New Hampshire Wildcats
-295,Oakland Golden Grizzlies
-296,SE Louisiana Lions
-297,Sacred Heart Pioneers
-298,Army Black Knights
-299,UTSA Roadrunners
+293,Oakland Golden Grizzlies
+294,Northern Arizona Lumberjacks
+295,New Hampshire Wildcats
+296,Army Black Knights
+297,SE Louisiana Lions
+298,Sacred Heart Pioneers
+299,Central Connecticut Blue Devils
 300,VMI Keydets
-301,Central Connecticut Blue Devils
-302,West Florida Argonauts
-303,Southeast Missouri State Redhawks
-304,Alabama A&M Bulldogs
+301,West Florida Argonauts
+302,Southeast Missouri State Redhawks
+303,Alabama A&M Bulldogs
+304,UTSA Roadrunners
 305,East Texas A&M Lions
 306,Wagner Seahawks
 307,IU Indianapolis Jaguars
-308,North Carolina Central Eagles
-309,Southern Jaguars
+308,Southern Jaguars
+309,Weber State Wildcats
 310,Omaha Mavericks
-311,Weber State Wildcats
-312,Nicholls Colonels
-313,Air Force Falcons
-314,Mercyhurst Lakers
-315,Incarnate Word Cardinals
+311,Nicholls Colonels
+312,North Carolina Central Eagles
+313,Incarnate Word Cardinals
+314,Air Force Falcons
+315,Mercyhurst Lakers
 316,Navy Midshipmen
 317,Bryant Bulldogs
 318,Missouri State Bears
@@ -323,18 +323,18 @@ bpi_rank,team_bpi
 322,North Florida Ospreys
 323,Southern Indiana Screaming Eagles
 324,Le Moyne Dolphins
-325,Saint Peter's Peacocks
-326,Maine Black Bears
-327,Chicago State Cougars
-328,Manhattan Jaspers
-329,Long Island University Sharks
-330,New Haven Chargers
-331,North Alabama Lions
-332,Prairie View A&M Panthers
-333,West Georgia Wolves
-334,Binghamton Bearcats
-335,Bucknell Bison
-336,South Carolina State Bulldogs
+325,North Alabama Lions
+326,Saint Peter's Peacocks
+327,Maine Black Bears
+328,Chicago State Cougars
+329,Manhattan Jaspers
+330,Long Island University Sharks
+331,New Haven Chargers
+332,West Georgia Wolves
+333,Binghamton Bearcats
+334,Prairie View A&M Panthers
+335,South Carolina State Bulldogs
+336,Bucknell Bison
 337,Mount St. Mary's Mountaineers
 338,South Carolina Upstate Spartans
 339,Coppin State Eagles
@@ -345,10 +345,10 @@ bpi_rank,team_bpi
 344,Stonehill Skyhawks
 345,Detroit Mercy Titans
 346,UL Monroe Warhawks
-347,Western Illinois Leathernecks
-348,Norfolk State Spartans
-349,UAlbany Great Danes
-350,Delaware State Hornets
+347,Norfolk State Spartans
+348,UAlbany Great Danes
+349,Delaware State Hornets
+350,Western Illinois Leathernecks
 351,NJIT Highlanders
 352,Texas Southern Tigers
 353,Gardner-Webb Runnin' Bulldogs
