@@ -1,5 +1,5 @@
 {
-  "updated": "Updated: 12/16/2026 at 12:45 pm EST",
+  "updated": "Updated: 12/16/2026 at 06:43 pm EST",
   "teams": [
     {
       "team": "Illinois",
@@ -1298,28 +1298,28 @@
       "wab": -0.81
     },
     {
-      "team": "Western Kentucky",
-      "record": "7-4",
-      "ap_rank": null,
-      "avg_rank": 109,
-      "net_rank": 90,
-      "kenpom_rank": 100,
-      "bpi_rank": 118,
-      "sos_rank": 137,
-      "wab_rank": 102,
-      "wab": -1.1
-    },
-    {
       "team": "San Diego",
       "record": "9-3",
       "ap_rank": null,
-      "avg_rank": 110,
+      "avg_rank": 109,
       "net_rank": 95,
       "kenpom_rank": 107,
       "bpi_rank": 149,
       "sos_rank": 174,
       "wab_rank": 85,
       "wab": -0.57
+    },
+    {
+      "team": "Western Kentucky",
+      "record": "7-4",
+      "ap_rank": null,
+      "avg_rank": 110,
+      "net_rank": 90,
+      "kenpom_rank": 100,
+      "bpi_rank": 118,
+      "sos_rank": 137,
+      "wab_rank": 102,
+      "wab": -1.1
     },
     {
       "team": "Richmond",
@@ -1538,10 +1538,22 @@
       "wab": -3.57
     },
     {
+      "team": "Rice",
+      "record": "9-3",
+      "ap_rank": null,
+      "avg_rank": 129,
+      "net_rank": 125,
+      "kenpom_rank": 143,
+      "bpi_rank": 158,
+      "sos_rank": 178,
+      "wab_rank": 105,
+      "wab": -1.17
+    },
+    {
       "team": "Western Michigan",
       "record": "8-3",
       "ap_rank": null,
-      "avg_rank": 129,
+      "avg_rank": 130,
       "net_rank": 137,
       "kenpom_rank": 148,
       "bpi_rank": 131,
@@ -1553,25 +1565,13 @@
       "team": "Kansas State",
       "record": "5-6",
       "ap_rank": null,
-      "avg_rank": 130,
+      "avg_rank": 131,
       "net_rank": 147,
       "kenpom_rank": 115,
       "bpi_rank": 110,
       "sos_rank": 11,
       "wab_rank": 163,
       "wab": -2.34
-    },
-    {
-      "team": "Rice",
-      "record": "8-3",
-      "ap_rank": null,
-      "avg_rank": 131,
-      "net_rank": 125,
-      "kenpom_rank": 143,
-      "bpi_rank": 158,
-      "sos_rank": 178,
-      "wab_rank": 105,
-      "wab": -1.17
     },
     {
       "team": "Central Arkansas",
@@ -2426,28 +2426,28 @@
       "wab": -2.09
     },
     {
-      "team": "Campbell",
-      "record": "5-7",
-      "ap_rank": null,
-      "avg_rank": 203,
-      "net_rank": 180,
-      "kenpom_rank": 195,
-      "bpi_rank": 196,
-      "sos_rank": 227,
-      "wab_rank": 219,
-      "wab": -3.18
-    },
-    {
       "team": "Radford",
       "record": "6-7",
       "ap_rank": null,
-      "avg_rank": 204,
+      "avg_rank": 203,
       "net_rank": 210,
       "kenpom_rank": 213,
       "bpi_rank": 171,
       "sos_rank": 217,
       "wab_rank": 253,
       "wab": -3.92
+    },
+    {
+      "team": "Campbell",
+      "record": "5-7",
+      "ap_rank": null,
+      "avg_rank": 204,
+      "net_rank": 180,
+      "kenpom_rank": 195,
+      "bpi_rank": 196,
+      "sos_rank": 227,
+      "wab_rank": 219,
+      "wab": -3.18
     },
     {
       "team": "Tarleton State",
@@ -2558,10 +2558,22 @@
       "wab": -2.82
     },
     {
+      "team": "Jacksonville State",
+      "record": "7-6",
+      "ap_rank": null,
+      "avg_rank": 214,
+      "net_rank": 256,
+      "kenpom_rank": 222,
+      "bpi_rank": 240,
+      "sos_rank": 131,
+      "wab_rank": 257,
+      "wab": -3.93
+    },
+    {
       "team": "New Mexico State",
       "record": "3-8",
       "ap_rank": null,
-      "avg_rank": 214,
+      "avg_rank": 215,
       "net_rank": 215,
       "kenpom_rank": 166,
       "bpi_rank": 199,
@@ -2573,7 +2585,7 @@
       "team": "Northeastern",
       "record": "5-7",
       "ap_rank": null,
-      "avg_rank": 215,
+      "avg_rank": 216,
       "net_rank": 207,
       "kenpom_rank": 211,
       "bpi_rank": 212,
@@ -2585,25 +2597,13 @@
       "team": "Portland",
       "record": "6-6",
       "ap_rank": null,
-      "avg_rank": 216,
+      "avg_rank": 217,
       "net_rank": 233,
       "kenpom_rank": 218,
       "bpi_rank": 231,
       "sos_rank": 195,
       "wab_rank": 260,
       "wab": -3.96
-    },
-    {
-      "team": "Jacksonville State",
-      "record": "6-6",
-      "ap_rank": null,
-      "avg_rank": 217,
-      "net_rank": 256,
-      "kenpom_rank": 222,
-      "bpi_rank": 240,
-      "sos_rank": 131,
-      "wab_rank": 257,
-      "wab": -3.93
     },
     {
       "team": "Drexel",
@@ -3110,28 +3110,28 @@
       "wab": -4.06
     },
     {
-      "team": "Georgia Southern",
-      "record": "5-8",
-      "ap_rank": null,
-      "avg_rank": 260,
-      "net_rank": 244,
-      "kenpom_rank": 270,
-      "bpi_rank": 269,
-      "sos_rank": 177,
-      "wab_rank": 340,
-      "wab": -6.21
-    },
-    {
       "team": "North Dakota",
       "record": "7-6",
       "ap_rank": null,
-      "avg_rank": 261,
+      "avg_rank": 260,
       "net_rank": 258,
       "kenpom_rank": 273,
       "bpi_rank": 284,
       "sos_rank": 280,
       "wab_rank": 242,
       "wab": -3.81
+    },
+    {
+      "team": "Georgia Southern",
+      "record": "5-8",
+      "ap_rank": null,
+      "avg_rank": 261,
+      "net_rank": 244,
+      "kenpom_rank": 270,
+      "bpi_rank": 269,
+      "sos_rank": 177,
+      "wab_rank": 340,
+      "wab": -6.21
     },
     {
       "team": "Coastal Carolina",
@@ -4371,7 +4371,7 @@
     },
     {
       "team": "Arkansas-Pine Bluff",
-      "record": "0-12",
+      "record": "1-12",
       "ap_rank": null,
       "avg_rank": 365,
       "net_rank": 365,
