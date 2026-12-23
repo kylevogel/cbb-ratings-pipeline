@@ -30,8 +30,8 @@ kenpom_rank,team_kenpom,record
 29,Texas A&M,12-1
 30,Alabama,8-5
 31,Louisville,9-4
-32,Arkansas,9-4
-33,Baylor,9-3
+32,Baylor,9-3
+33,Arkansas,9-4
 34,Cincinnati,12-1
 35,TCU,11-2
 36,Tennessee,10-3
@@ -41,11 +41,11 @@ kenpom_rank,team_kenpom,record
 40,Minnesota,9-4
 41,Ohio State,8-6
 42,San Diego State,10-2
-43,Murray State,13-1
-44,Pittsburgh,13-1
+43,Pittsburgh,13-1
+44,Murray State,13-1
 45,Michigan,8-5
-46,Grand Canyon,11-2
-47,Purdue,8-6
+46,Purdue,8-6
+47,Grand Canyon,11-2
 48,Syracuse,11-2
 49,Virginia Tech,11-3
 50,NC State,10-4
@@ -84,11 +84,11 @@ kenpom_rank,team_kenpom,record
 83,New Mexico,9-3
 84,Oklahoma,8-5
 85,Stanford,10-4
-86,UC Santa Barbara,10-2
-87,Seattle,11-3
+86,Seattle,11-3
+87,UC Santa Barbara,10-2
 88,Santa Clara,9-5
-89,Maryland,6-7
-90,Davidson,12-2
+89,Davidson,12-2
+90,Maryland,6-7
 91,Butler,8-5
 92,Tulsa,10-4
 93,Georgetown,9-4
@@ -124,8 +124,8 @@ kenpom_rank,team_kenpom,record
 123,Montana State,7-6
 124,Central Arkansas,10-4
 125,Richmond,9-5
-126,UIC,10-4
-127,Liberty,10-4
+126,Liberty,10-4
+127,UIC,10-4
 128,Cal State Fullerton,8-4
 129,Furman,12-3
 130,Penn,10-4
@@ -142,20 +142,20 @@ kenpom_rank,team_kenpom,record
 141,Arkansas State,12-3
 142,San Francisco,9-6
 143,Marshall,7-6
-144,Western Michigan,9-4
-145,Delaware,8-5
-146,UTEP,8-4
-147,Temple,8-6
-148,Georgia Tech,8-6
-149,Towson,7-6
-150,Stephen F. Austin,8-5
-151,Valparaiso,9-4
-152,St. Thomas,9-8
-153,Bethune-Cookman,2-11
-154,Southern Illinois,7-6
-155,Charleston,8-6
-156,William & Mary,9-5
-157,Ohio,8-3
+144,Ohio,9-3
+145,Western Michigan,9-4
+146,Delaware,8-5
+147,UTEP,8-4
+148,Temple,8-6
+149,Georgia Tech,8-6
+150,Towson,7-6
+151,Stephen F. Austin,8-5
+152,Valparaiso,9-4
+153,St. Thomas,9-8
+154,Bethune-Cookman,2-11
+155,Southern Illinois,7-6
+156,Charleston,8-6
+157,William & Mary,9-5
 158,Belmont,9-5
 159,Northern Illinois,9-5
 160,Drake,8-6
@@ -166,22 +166,22 @@ kenpom_rank,team_kenpom,record
 165,Columbia,9-4
 166,Siena,10-4
 167,Stony Brook,10-4
-168,Princeton,8-6
-169,Florida Atlantic,7-6
+168,Florida Atlantic,7-6
+169,Princeton,8-6
 170,New Mexico State,5-8
 171,Colgate,7-7
 172,FIU,9-4
 173,Middle Tennessee,9-5
-174,Duquesne,8-5
-175,Utah Valley,7-5
-176,Eastern Michigan,8-5
+174,Utah Valley,7-5
+175,Eastern Michigan,8-5
+176,Duquesne,8-5
 177,Houston Christian,9-4
 178,Cal State Northridge,7-5
 179,Toledo,6-6
 180,Boston University,9-4
 181,Cal State Bakersfield,7-5
-182,Lamar,7-6
-183,Louisiana Tech,10-5
+182,Louisiana Tech,10-5
+183,Lamar,7-6
 184,Utah,7-6
 185,Campbell,6-7
 186,Massachusetts,7-5
@@ -193,9 +193,9 @@ kenpom_rank,team_kenpom,record
 192,South Dakota State,11-4
 193,Fresno State,9-5
 194,Yale,8-6
-195,Loyola Marymount,7-8
-196,Texas A&M-CC,7-6
-197,Buffalo,5-8
+195,Buffalo,5-8
+196,Loyola Marymount,7-8
+197,Texas A&M-CC,7-6
 198,American,7-7
 199,Tulane,7-7
 200,Cornell,8-5
@@ -230,9 +230,9 @@ kenpom_rank,team_kenpom,record
 229,Chattanooga,8-6
 230,Radford,7-8
 231,Sacramento State,3-8
-232,Youngstown State,8-6
-233,North Florida,9-6
-234,Iona,6-8
+232,North Florida,9-6
+233,Iona,6-8
+234,Youngstown State,8-6
 235,Fairfield,9-4
 236,Utah Tech,7-7
 237,Tarleton St.,9-5
@@ -246,8 +246,8 @@ kenpom_rank,team_kenpom,record
 245,Long Beach State,4-8
 246,UC Riverside,4-8
 247,Kansas City,9-7
-248,IUPUI,8-6
-249,La Salle,8-6
+248,La Salle,8-6
+249,IUPUI,8-6
 250,South Dakota,8-8
 251,Jacksonville,4-10
 252,Drexel,7-6
@@ -257,8 +257,8 @@ kenpom_rank,team_kenpom,record
 256,Northern Colorado,7-7
 257,UMass Lowell,8-7
 258,South Alabama,7-7
-259,Air Force,8-5
-260,East Carolina,5-8
+259,East Carolina,5-8
+260,Air Force,8-5
 261,Fairleigh Dickinson,8-6
 262,Grambling,7-6
 263,Dartmouth,7-6
@@ -273,18 +273,18 @@ kenpom_rank,team_kenpom,record
 272,Central Michigan,4-8
 273,UNC Greensboro,5-9
 274,Charleston Southern,7-8
-275,Wofford,7-8
-276,Winthrop,4-11
-277,Morehead State,7-8
+275,Morehead State,7-8
+276,Wofford,7-8
+277,Winthrop,4-11
 278,Lehigh,6-7
-279,Milwaukee,2-12
-280,Lipscomb,5-11
+279,Lipscomb,5-11
+280,Milwaukee,2-12
 281,Bryant,6-9
 282,Lafayette,5-9
 283,VMI,8-6
-284,UTSA,6-7
-285,Brown,6-8
-286,Ball State,4-8
+284,Ball State,4-8
+285,UTSA,6-7
+286,Brown,6-8
 287,North Dakota,8-8
 288,East Texas A&M,4-9
 289,Cal Baptist,5-7
@@ -316,21 +316,21 @@ kenpom_rank,team_kenpom,record
 315,New Hampshire,6-9
 316,Southeast Missouri State,7-8
 317,Alabama A&M,6-7
-318,Missouri St.,5-7
-319,UNC Asheville,5-10
+318,UNC Asheville,5-10
+319,Missouri St.,5-7
 320,Jackson State,2-11
 321,Incarnate Word,2-12
 322,ULM,3-11
 323,LSU New Orleans,3-10
 324,Purdue Fort Wayne,7-7
-325,Binghamton,8-6
-326,West Georgia,6-8
-327,Robert Morris,3-10
-328,UMBC,6-9
-329,Texas Southern,2-11
-330,Wagner,3-9
-331,Hampton,4-9
-332,Alabama State,4-10
+325,West Georgia,6-8
+326,Binghamton,8-6
+327,UMBC,6-9
+328,Texas Southern,2-11
+329,Hampton,4-9
+330,Robert Morris,3-11
+331,Alabama State,4-10
+332,Wagner,4-9
 333,Sacred Heart,4-10
 334,South Carolina St.,4-10
 335,Nicholls,3-10
@@ -351,7 +351,7 @@ kenpom_rank,team_kenpom,record
 350,Mississippi Valley State,0-12
 351,Mount St. Mary's,4-9
 352,Loyola Maryland,4-9
-353,NJIT,3-11
+353,NJIT,3-12
 354,Albany,4-11
 355,New Haven,6-8
 356,Eastern Illinois,4-11
