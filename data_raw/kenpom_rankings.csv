@@ -13,10 +13,10 @@ kenpom_rank,team_kenpom,record
 12,Ole Miss,12-1
 13,West Virginia,12-2
 14,Nebraska,12-1
-15,LSU,13-0
-16,Connecticut,9-4
-17,Michigan State,12-1
-18,St. John's,11-2
+15,St. John's,12-2
+16,LSU,13-0
+17,Connecticut,9-4
+18,Michigan State,12-1
 19,UCLA,12-1
 20,Iowa State,10-3
 21,Utah State,11-2
@@ -52,7 +52,7 @@ kenpom_rank,team_kenpom,record
 51,DePaul,9-4
 52,Saint Mary's,11-4
 53,Notre Dame,11-3
-54,Seton Hall,12-1
+54,Seton Hall,12-2
 55,Villanova,9-4
 56,SMU,12-2
 57,Memphis,8-5
@@ -61,11 +61,11 @@ kenpom_rank,team_kenpom,record
 60,Xavier,10-4
 61,Georgia,10-3
 62,Mississippi St.,9-4
-63,Arizona State,9-3
-64,Wisconsin,8-5
-65,Providence,8-6
-66,Rutgers,8-4
-67,Wichita State,11-3
+63,Wisconsin,8-5
+64,Providence,8-6
+65,Rutgers,8-4
+66,Wichita State,11-3
+67,Arizona State,10-3
 68,High Point,14-1
 69,Wake Forest,10-4
 70,Florida State,10-4
@@ -100,8 +100,8 @@ kenpom_rank,team_kenpom,record
 99,Clemson,7-7
 100,Western Kentucky,9-4
 101,UC Irvine,9-3
-102,Charlotte,12-2
-103,Colorado State,9-5
+102,Colorado State,9-5
+103,Charlotte,12-2
 104,UNC Wilmington,12-1
 105,Tennessee Tech,12-3
 106,Akron,9-3
@@ -159,9 +159,9 @@ kenpom_rank,team_kenpom,record
 158,Belmont,9-5
 159,Northern Illinois,9-5
 160,Tennessee State,7-4
-161,Drake,8-6
-162,Hawaii,8-4
-163,Portland State,9-5
+161,Portland State,9-5
+162,Drake,8-6
+163,Hawaii,8-4
 164,Rice,9-5
 165,Columbia,9-4
 166,Siena,10-4
@@ -190,8 +190,8 @@ kenpom_rank,team_kenpom,record
 189,East Tennessee State,10-5
 190,Georgia State,6-9
 191,Fresno State,9-5
-192,UT Martin,9-7
-193,South Dakota State,11-4
+192,South Dakota State,11-4
+193,UT Martin,9-7
 194,Yale,8-6
 195,Buffalo,5-8
 196,Loyola Marymount,7-8
@@ -210,14 +210,14 @@ kenpom_rank,team_kenpom,record
 209,UAB,7-7
 210,Portland,7-8
 211,Evansville,7-6
-212,Western Carolina,7-7
+212,Idaho,6-8
 213,Oral Roberts,7-6
-214,Northwestern State,6-7
-215,Northeastern,5-9
-216,Eastern Washington,5-9
-217,Denver,6-9
-218,UC San Diego,5-7
-219,Idaho,6-7
+214,Western Carolina,7-7
+215,Northwestern State,6-7
+216,Northeastern,5-9
+217,Eastern Washington,5-9
+218,Denver,6-9
+219,UC San Diego,5-7
 220,Coastal Carolina,8-7
 221,Howard,8-7
 222,Samford,8-5
@@ -314,8 +314,8 @@ kenpom_rank,team_kenpom,record
 313,Prairie View A&M,4-9
 314,Cleveland St.,6-7
 315,Southeast Missouri State,7-8
-316,New Hampshire,6-9
-317,Alabama A&M,6-7
+316,Alabama A&M,6-7
+317,New Hampshire,6-9
 318,UNC Asheville,5-10
 319,Missouri St.,5-7
 320,Jackson State,2-11
