@@ -1,5 +1,5 @@
 {
-  "updated": "Updated: 12/27/2026 at 12:15 pm EST",
+  "updated": "Updated: 12/27/2026 at 04:47 pm EST",
   "teams": [
     {
       "team": "Illinois",
@@ -2090,10 +2090,22 @@
       "wab": -2.6
     },
     {
+      "team": "Duquesne",
+      "record": "9-5",
+      "ap_rank": null,
+      "avg_rank": 175,
+      "net_rank": 208,
+      "kenpom_rank": 175,
+      "bpi_rank": 191,
+      "sos_rank": 122,
+      "wab_rank": 210,
+      "wab": -3.71
+    },
+    {
       "team": "Yale",
       "record": "8-6",
       "ap_rank": null,
-      "avg_rank": 175,
+      "avg_rank": 176,
       "net_rank": 196,
       "kenpom_rank": 194,
       "bpi_rank": 152,
@@ -2105,7 +2117,7 @@
       "team": "Colgate",
       "record": "7-7",
       "ap_rank": null,
-      "avg_rank": 176,
+      "avg_rank": 177,
       "net_rank": 156,
       "kenpom_rank": 171,
       "bpi_rank": 148,
@@ -2117,7 +2129,7 @@
       "team": "Florida Atlantic",
       "record": "7-6",
       "ap_rank": null,
-      "avg_rank": 177,
+      "avg_rank": 178,
       "net_rank": 189,
       "kenpom_rank": 168,
       "bpi_rank": 194,
@@ -2129,25 +2141,13 @@
       "team": "Massachusetts",
       "record": "7-5",
       "ap_rank": null,
-      "avg_rank": 178,
+      "avg_rank": 179,
       "net_rank": 183,
       "kenpom_rank": 185,
       "bpi_rank": 173,
       "sos_rank": 170,
       "wab_rank": 184,
       "wab": -3.2
-    },
-    {
-      "team": "Duquesne",
-      "record": "8-5",
-      "ap_rank": null,
-      "avg_rank": 179,
-      "net_rank": 208,
-      "kenpom_rank": 175,
-      "bpi_rank": 191,
-      "sos_rank": 122,
-      "wab_rank": 210,
-      "wab": -3.71
     },
     {
       "team": "Fresno State",
@@ -3689,7 +3689,7 @@
       "team": "UNC Asheville",
       "record": "5-10",
       "ap_rank": null,
-      "avg_rank": 308,
+      "avg_rank": 307,
       "net_rank": 309,
       "kenpom_rank": 318,
       "bpi_rank": 289,
