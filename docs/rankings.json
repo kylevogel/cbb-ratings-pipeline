@@ -1,5 +1,5 @@
 {
-  "updated": "Updated: 12/27/2026 at 04:47 pm EST",
+  "updated": "Updated: 12/27/2026 at 08:55 pm EST",
   "teams": [
     {
       "team": "Illinois",
@@ -891,7 +891,7 @@
     },
     {
       "team": "Saint Louis",
-      "record": "9-4",
+      "record": "10-4",
       "ap_rank": null,
       "avg_rank": 75,
       "net_rank": 77,
@@ -963,7 +963,7 @@
     },
     {
       "team": "George Mason",
-      "record": "11-2",
+      "record": "12-2",
       "ap_rank": null,
       "avg_rank": 81,
       "net_rank": 91,
@@ -1598,10 +1598,22 @@
       "wab": -1.37
     },
     {
+      "team": "Sam Houston",
+      "record": "8-6",
+      "ap_rank": null,
+      "avg_rank": 134,
+      "net_rank": 114,
+      "kenpom_rank": 118,
+      "bpi_rank": 131,
+      "sos_rank": 144,
+      "wab_rank": 114,
+      "wab": -1.58
+    },
+    {
       "team": "Dayton",
       "record": "7-7",
       "ap_rank": null,
-      "avg_rank": 134,
+      "avg_rank": 135,
       "net_rank": 131,
       "kenpom_rank": 121,
       "bpi_rank": 105,
@@ -1613,7 +1625,7 @@
       "team": "Cal State Fullerton",
       "record": "8-4",
       "ap_rank": null,
-      "avg_rank": 135,
+      "avg_rank": 136,
       "net_rank": 117,
       "kenpom_rank": 128,
       "bpi_rank": 155,
@@ -1625,25 +1637,13 @@
       "team": "Arkansas State",
       "record": "12-3",
       "ap_rank": null,
-      "avg_rank": 136,
+      "avg_rank": 137,
       "net_rank": 144,
       "kenpom_rank": 141,
       "bpi_rank": 145,
       "sos_rank": 294,
       "wab_rank": 103,
       "wab": -1.21
-    },
-    {
-      "team": "Sam Houston",
-      "record": "7-6",
-      "ap_rank": null,
-      "avg_rank": 137,
-      "net_rank": 114,
-      "kenpom_rank": 118,
-      "bpi_rank": 131,
-      "sos_rank": 144,
-      "wab_rank": 114,
-      "wab": -1.58
     },
     {
       "team": "North Texas",
@@ -2018,28 +2018,28 @@
       "wab": -3.58
     },
     {
-      "team": "FIU",
-      "record": "9-4",
-      "ap_rank": null,
-      "avg_rank": 169,
-      "net_rank": 191,
-      "kenpom_rank": 172,
-      "bpi_rank": 160,
-      "sos_rank": 251,
-      "wab_rank": 124,
-      "wab": -1.89
-    },
-    {
       "team": "Washington State",
       "record": "6-9",
       "ap_rank": null,
-      "avg_rank": 170,
+      "avg_rank": 169,
       "net_rank": 182,
       "kenpom_rank": 139,
       "bpi_rank": 168,
       "sos_rank": 17,
       "wab_rank": 262,
       "wab": -4.9
+    },
+    {
+      "team": "FIU",
+      "record": "9-4",
+      "ap_rank": null,
+      "avg_rank": 170,
+      "net_rank": 191,
+      "kenpom_rank": 172,
+      "bpi_rank": 160,
+      "sos_rank": 251,
+      "wab_rank": 124,
+      "wab": -1.89
     },
     {
       "team": "Princeton",
@@ -3689,7 +3689,7 @@
       "team": "UNC Asheville",
       "record": "5-10",
       "ap_rank": null,
-      "avg_rank": 307,
+      "avg_rank": 308,
       "net_rank": 309,
       "kenpom_rank": 318,
       "bpi_rank": 289,
